@@ -1,0 +1,25 @@
+# Preserved entry
+findings.txt
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+env/
+ENV/
+
+# Data files (not committing raw 16MB dataset or archives to GitHub)
+data/raw/*.csv
+data/raw/*.zip
+data/raw/*.tar.gz
+
+# System & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

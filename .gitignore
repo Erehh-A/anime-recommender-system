@@ -20,6 +20,7 @@ ENV/
 data/raw/*.csv
 data/raw/*.zip
 data/raw/*.tar.gz
+data/processed/*.csv
 
 # System & IDE files
 .DS_Store

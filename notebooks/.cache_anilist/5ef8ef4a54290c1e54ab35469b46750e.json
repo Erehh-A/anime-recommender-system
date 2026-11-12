@@ -1,0 +1,1274 @@
+{
+  "Page": {
+    "pageInfo": {
+      "currentPage": 1,
+      "hasNextPage": true,
+      "total": 5000
+    },
+    "media": [
+      {
+        "id": 198966,
+        "idMal": 62516,
+        "title": {
+          "romaji": "Dandadan 3rd Season",
+          "english": null,
+          "native": "ダンダダン 第3期"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Fantasy",
+          "Sci-Fi",
+          "Supernatural"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": null,
+          "day": null
+        },
+        "description": "The third season of <i>Dandadan</i>.",
+        "siteUrl": "https://anilist.co/anime/198966"
+      },
+      {
+        "id": 181641,
+        "idMal": 59873,
+        "title": {
+          "romaji": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san Season 2",
+          "english": null,
+          "native": "時々ボソッとロシア語でデレる隣のアーリャさん Season 2"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Comedy",
+          "Romance",
+          "Slice of Life"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": null,
+          "day": null
+        },
+        "description": "The second season of <i> Tokidoki Bosotto Russiago de Dereru Tonari no Alya-san</i>.",
+        "siteUrl": "https://anilist.co/anime/181641"
+      },
+      {
+        "id": 171952,
+        "idMal": 57584,
+        "title": {
+          "romaji": "Kage no Jitsuryokusha ni Naritakute!: Zankyou-hen",
+          "english": null,
+          "native": "劇場版 陰の実力者になりたくて！ 残響編"
+        },
+        "format": "MOVIE",
+        "status": "NOT_YET_RELEASED",
+        "episodes": 1,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Comedy",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": null,
+          "day": null
+        },
+        "description": "Theatrical follow-up to <i>Kage no Jitsuryokusha ni Naritakute! 2nd season</i>.",
+        "siteUrl": "https://anilist.co/anime/171952"
+      },
+      {
+        "id": 209939,
+        "idMal": 63816,
+        "title": {
+          "romaji": "Sousou no Frieren 3rd Season",
+          "english": null,
+          "native": "葬送のフリーレン 第3期"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Adventure",
+          "Drama",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 10,
+          "day": null
+        },
+        "description": "The third season of <i>Sousou no Frieren</i>.",
+        "siteUrl": "https://anilist.co/anime/209939"
+      },
+      {
+        "id": 178031,
+        "idMal": 59068,
+        "title": {
+          "romaji": "Dungeon Meshi 2nd Season",
+          "english": "Delicious in Dungeon Season 2",
+          "native": "ダンジョン飯 第２期"
+        },
+        "format": "ONA",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Adventure",
+          "Comedy",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 10,
+          "day": null
+        },
+        "description": "The second season of <i>Dungeon Meshi</i>.\n\n",
+        "siteUrl": "https://anilist.co/anime/178031"
+      },
+      {
+        "id": 143103,
+        "idMal": 50668,
+        "title": {
+          "romaji": "Mahoutsukai no Yoru",
+          "english": "Witch on the Holy Night",
+          "native": "魔法使いの夜"
+        },
+        "format": "MOVIE",
+        "status": "NOT_YET_RELEASED",
+        "episodes": 1,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Drama",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 11,
+          "day": 20
+        },
+        "description": "Aoko Aozaki, an ordinary high school girl, is actually a Magician who lives in the modern world...though she is still only an apprentice. As she spends her days living alongside her housemate, Alice Kuonji, striving to become a full-fledged Magician...<br>\n<br>\nThe girl meets a boy.<br>\n<br>\nThis is the beginning of one young girl’s story — the tale of a Witch.<br>\n<br>\n(Source: Crunchyroll)",
+        "siteUrl": "https://anilist.co/anime/143103"
+      },
+      {
+        "id": 186712,
+        "idMal": 61006,
+        "title": {
+          "romaji": "Bocchi the Rock! 2nd Season",
+          "english": null,
+          "native": "ぼっち・ざ・ろっく！ 2期"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Comedy",
+          "Music",
+          "Slice of Life"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "<i>We will Be back！</i><br><br>\n\nThe second season of <i>Bocchi the Rock!</i><br><br>\n\n(Source: Official BTR Twitter)",
+        "siteUrl": "https://anilist.co/anime/186712"
+      },
+      {
+        "id": 177704,
+        "idMal": 58934,
+        "title": {
+          "romaji": "MASHLE: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+          "english": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
+          "native": "マッシュル-MASHLE- 三魔対争神覚者最終試験編"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Comedy",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 1,
+          "day": null
+        },
+        "description": "The third season of <i>MASHLE</i>, adapting the Tri-Magic-Athalon Divine Visionary Final Exam Arc.",
+        "siteUrl": "https://anilist.co/anime/177704"
+      },
+      {
+        "id": 189323,
+        "idMal": 61338,
+        "title": {
+          "romaji": "Shangri-La Frontier 3rd Season",
+          "english": "Shangri-La Frontier Season 3",
+          "native": "シャングリラ・フロンティア 3rd season"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Fantasy",
+          "Sci-Fi"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 1,
+          "day": 10
+        },
+        "description": "The third season of <i>Shangri-La Frontier</i>.",
+        "siteUrl": "https://anilist.co/anime/189323"
+      },
+      {
+        "id": 213702,
+        "idMal": 64516,
+        "title": {
+          "romaji": "Tongari Boushi no Atelier 2nd Season",
+          "english": "Witch Hat Atelier Season 2",
+          "native": "とんがり帽子のアトリエ 第2期"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Drama",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "The second season of <i>Tongari Boushi no Atelier</i>.",
+        "siteUrl": "https://anilist.co/anime/213702"
+      },
+      {
+        "id": 195200,
+        "idMal": 62546,
+        "title": {
+          "romaji": "Kimetsu no Yaiba: Mugenjou-hen Movie 2",
+          "english": "Demon Slayer: Kimetsu no Yaiba Infinity Castle Part 2",
+          "native": "劇場版「鬼滅の刃」無限城編 第二章"
+        },
+        "format": "MOVIE",
+        "status": "NOT_YET_RELEASED",
+        "episodes": 1,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Drama",
+          "Supernatural"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "Part 2 of the theatrical trilogy adaptation of the Infinity Castle Arc.",
+        "siteUrl": "https://anilist.co/anime/195200"
+      },
+      {
+        "id": 186822,
+        "idMal": 61035,
+        "title": {
+          "romaji": "Ki ni Natteru Hito ga Otoko ja Nakatta",
+          "english": "The Guy She Was Interested In Wasn't a Guy At All",
+          "native": "気になってる人が男じゃなかった"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Music",
+          "Romance"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 1,
+          "day": 8
+        },
+        "description": "Fashionable and upbeat high schooler Aya falls head over heels for an employee at a local CD shop. He's got an air of mystery about him, great style, and an impeccable music taste. Little does she know—this supposedly male employee is actually her female classmate Mitsuki! Mitsuki generally keeps to herself, but since her seat is right next to Aya's, she can't help but be extremely aware of the other's crush. Revealing the truth is out of the question for Mitsuki—but perhaps getting closer to Aya wouldn't be so bad...<br>\n<br>\n(Source: Yen Press)",
+        "siteUrl": "https://anilist.co/anime/186822"
+      },
+      {
+        "id": 200929,
+        "idMal": 62844,
+        "title": {
+          "romaji": "Kusuriya no Hitorigoto: Bouhi no Hihou",
+          "english": "The Apothecary Diaries: The Late Lady’s Treasure",
+          "native": "薬屋のひとりごと 亡妃の秘宝"
+        },
+        "format": "MOVIE",
+        "status": "NOT_YET_RELEASED",
+        "episodes": 1,
+        "averageScore": null,
+        "genres": [
+          "Drama",
+          "Mystery"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 12,
+          "day": 11
+        },
+        "description": "The curtains rise on a new mystery surrounding a secret treasure hidden in a city on the water.<br><br>\n\nThe emperor gives Jinshi an order. He must grant the final wish of a concubine who passed away five years ago by returning her to her homeland. In order to return her to her family, Jinshi examines the remains, only to discover that they’re in pristine condition. She’s beautiful, as if she were still alive. To solve the mystery of the remains, Jinshi drags Maomao along on a journey to Binan-shu, the southern province ruled by the Bi clan.<br><br>\n\nThey arrive at a bustling city on the water. Maomao is excited to see herbs and medicines she has never seen before, but tensions are high in the area, as pirates are viciously trying to find the treasure their late leader hid away.<br><br>\n\n<i>“I hope nothing happens...”</i>\n<br><br>\nJinshi’s premonition comes true. On the day of the concubine’s funeral, a huge incident occurs, triggering a chain of events that nobody could see coming.<br><br>\n\n(Source: Crunchyroll)",
+        "siteUrl": "https://anilist.co/anime/200929"
+      },
+      {
+        "id": 211496,
+        "idMal": 64058,
+        "title": {
+          "romaji": "Kagurabachi",
+          "english": "Kagurabachi",
+          "native": "カグラバチ"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Drama",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 4,
+          "day": null
+        },
+        "description": "Young Chihiro spends his days training under his famous swordsmith father. One day he hopes to become a great sword-maker himself. The goofy father and the serious son--they thought these days would last forever. But suddenly, tragedy strikes. A dark day soaked in blood. Chihiro and his blade now live only for revenge.<br><br>\n\n(Source: MANGA Plus)",
+        "siteUrl": "https://anilist.co/anime/211496"
+      },
+      {
+        "id": 204429,
+        "idMal": 63143,
+        "title": {
+          "romaji": "Chainsaw Man: Shikaku-hen",
+          "english": null,
+          "native": "チェンソーマン 刺客篇"
+        },
+        "format": null,
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Drama",
+          "Horror",
+          "Supernatural"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "Sequel to <i>Chainsaw Man: Reze-hen</i>.",
+        "siteUrl": "https://anilist.co/anime/204429"
+      },
+      {
+        "id": 217434,
+        "idMal": 65077,
+        "title": {
+          "romaji": "Mushoku Tensei III: Isekai Ittara Honki Dasu Part 2",
+          "english": null,
+          "native": "無職転生Ⅲ ～異世界行ったら本気だす～ 第2クール"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Adventure",
+          "Drama",
+          "Ecchi",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": null,
+          "day": null
+        },
+        "description": "The second part of the third season of <i>Mushoku Tensei: Isekai Ittara Honki Dasu</i>.",
+        "siteUrl": "https://anilist.co/anime/217434"
+      },
+      {
+        "id": 209827,
+        "idMal": 63794,
+        "title": {
+          "romaji": "[Oshi no Ko] Final Season",
+          "english": null,
+          "native": "【推しの子】第4期 Final Season"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Drama",
+          "Mystery",
+          "Psychological",
+          "Supernatural"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "The fourth and final season of <i>[Oshi no Ko]</i>.",
+        "siteUrl": "https://anilist.co/anime/209827"
+      },
+      {
+        "id": 169579,
+        "idMal": 56732,
+        "title": {
+          "romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
+          "english": null,
+          "native": "世界最高の暗殺者、異世界貴族に転生する 2ndシーズン"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Drama",
+          "Fantasy",
+          "Mystery",
+          "Romance"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 1,
+          "day": null
+        },
+        "description": "The second season of <i>Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru.</i>",
+        "siteUrl": "https://anilist.co/anime/169579"
+      },
+      {
+        "id": 178467,
+        "idMal": 59139,
+        "title": {
+          "romaji": "Tsuki ga Michibiku Isekai Douchuu 3rd Season",
+          "english": null,
+          "native": "月が導く異世界道中 第三幕"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "The third season of <i>Tsuki ga Michibiku Isekai Douchuu</i>.",
+        "siteUrl": "https://anilist.co/anime/178467"
+      },
+      {
+        "id": 171630,
+        "idMal": 57557,
+        "title": {
+          "romaji": "THE ONE PIECE",
+          "english": "THE ONE PIECE",
+          "native": "THE ONE PIECE"
+        },
+        "format": null,
+        "status": "NOT_YET_RELEASED",
+        "episodes": 7,
+        "averageScore": null,
+        "genres": [
+          "Adventure"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 2,
+          "day": null
+        },
+        "description": "To commemorate the <i>ONE PIECE</i> anime's 25th anniversary: <i>THE ONE PIECE</i> anime by WIT Studio will recreate the story of the original <i>ONE PIECE</i> manga, starting from the East Blue arc.<br><br>\n\n(Source: Netflix, edited)",
+        "siteUrl": "https://anilist.co/anime/171630"
+      },
+      {
+        "id": 204363,
+        "idMal": 63139,
+        "title": {
+          "romaji": "SAKAMOTO DAYS 2nd Season",
+          "english": "SAKAMOTO DAYS Season 2",
+          "native": "SAKAMOTO DAYS 第2期"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Comedy"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 1,
+          "day": null
+        },
+        "description": "The second season of <i>SAKAMOTO DAYS</i>.",
+        "siteUrl": "https://anilist.co/anime/204363"
+      },
+      {
+        "id": 204436,
+        "idMal": 63147,
+        "title": {
+          "romaji": "Gachiakuta 2nd Season",
+          "english": "Gachiakuta Season 2",
+          "native": "ガチアクタ 第2期"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Drama",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "The second season of <i>Gachiakuta</i>.",
+        "siteUrl": "https://anilist.co/anime/204436"
+      },
+      {
+        "id": 179068,
+        "idMal": 59230,
+        "title": {
+          "romaji": "Zenchiteki na Dokusha no Shiten kara",
+          "english": "Omniscient Reader",
+          "native": "全知的な読者の視点から"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": null,
+          "day": null
+        },
+        "description": "Dokja was an average office worker whose sole interest was reading his favorite web novel 'Three Ways to Survive the Apocalypse.' But when the novel suddenly becomes reality, he is the only person who knows how the world will end. Armed with this realization, Dokja uses his understanding to change the course of the story, and the world, as he knows it.<br>\n<br>\n(Source: Crunchyroll)",
+        "siteUrl": "https://anilist.co/anime/179068"
+      },
+      {
+        "id": 209895,
+        "idMal": 63824,
+        "title": {
+          "romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
+          "english": null,
+          "native": "呪術廻戦 死滅回游 後編"
+        },
+        "format": null,
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Drama",
+          "Supernatural"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "The fourth season of <i>Jujutsu Kaisen</i>.",
+        "siteUrl": "https://anilist.co/anime/209895"
+      },
+      {
+        "id": 213846,
+        "idMal": 64546,
+        "title": {
+          "romaji": "Ore dake Level Up na Ken: Beyond the System",
+          "english": "Solo Leveling: Beyond the System",
+          "native": "俺だけレベルアップな件 - Beyond the System -"
+        },
+        "format": "MOVIE",
+        "status": "NOT_YET_RELEASED",
+        "episodes": 1,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "Sequel movie to <i>Ore dake Level Up na Ken: Season 2 - Arise from the Shadow</i>.",
+        "siteUrl": "https://anilist.co/anime/213846"
+      },
+      {
+        "id": 213457,
+        "idMal": 64459,
+        "title": {
+          "romaji": "Fool Night",
+          "english": "Fool Night",
+          "native": "フールナイト"
+        },
+        "format": "ONA",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Drama",
+          "Psychological",
+          "Sci-Fi",
+          "Thriller"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 11,
+          "day": 26
+        },
+        "description": "The earth of the distant future is covered in thick clouds, and the sun no longer shines. Plants wither, and oxygen is thin. To fight extinction, humankind has developed a technology that turns humans into plants, providing a small amount of oxygen. Is this process sustainable? Is it ethical? Toshiro Kamiya must consider these questions as he’s faced with a difficult choice—save his family or save himself.\n<br><br>\nKamiya is at the end of his rope. His mother is ill, and his job barely pays for her medication, much less food. With few options left, he considers the life-changing process of transfloration. Ready to give his body up for a payday, Kamiya is about to explore the limits of society’s waning humanity.\n<br><br>\n(Source: VIZ Media)",
+        "siteUrl": "https://anilist.co/anime/213457"
+      },
+      {
+        "id": 189796,
+        "idMal": 61398,
+        "title": {
+          "romaji": "Make Heroine ga Oosugiru! 2nd Season",
+          "english": null,
+          "native": "負けヒロインが多すぎる！第2期"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Comedy",
+          "Romance"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "The second season of <i>Make Heroine ga Oosugiru!</i>",
+        "siteUrl": "https://anilist.co/anime/189796"
+      },
+      {
+        "id": 179981,
+        "idMal": 59467,
+        "title": {
+          "romaji": "Chiyu Mahou no Machigatta Tsukaikata 2nd Season",
+          "english": "The Wrong Way to Use Healing Magic Season 2",
+          "native": "治癒魔法の間違った使い方 第2期"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "Announced at Otakon 2024's \"SPECIAL TALK LIVE for The Wrong Way to Use Healing Magic\" panel, the second season of <i>Chiyu Mahou no Machigatta Tsukaikata</i>.",
+        "siteUrl": "https://anilist.co/anime/179981"
+      },
+      {
+        "id": 187924,
+        "idMal": 61203,
+        "title": {
+          "romaji": "Kono Subarashii Sekai ni Shukufuku wo! 4",
+          "english": null,
+          "native": "この素晴らしい世界に祝福を！4"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Ecchi",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": null,
+          "day": null
+        },
+        "description": "The fourth season of <i>Kono Subarashii Sekai ni Shukufuku wo! </i><br><br>\n",
+        "siteUrl": "https://anilist.co/anime/187924"
+      },
+      {
+        "id": 213656,
+        "idMal": 64500,
+        "title": {
+          "romaji": "Tsue to Tsurugi no Wistoria Season 3",
+          "english": null,
+          "native": "杖と剣のウィストリア Season3"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Drama",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "The third season of <i>Tsue to Tsurugi no Wistoria.</i>",
+        "siteUrl": "https://anilist.co/anime/213656"
+      },
+      {
+        "id": 174871,
+        "idMal": 58967,
+        "title": {
+          "romaji": "Haikyuu!!: VS Chiisana Kyojin",
+          "english": null,
+          "native": "ハイキュー!! VS 小さな巨人"
+        },
+        "format": "MOVIE",
+        "status": "NOT_YET_RELEASED",
+        "episodes": 1,
+        "averageScore": null,
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Sports"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": null,
+          "day": null
+        },
+        "description": "Sequel to <i>Haikyuu!!: Gomi Suteba no Kessen</i>. The second film of Haikyuu!! FINAL. <br><br>\n",
+        "siteUrl": "https://anilist.co/anime/174871"
+      },
+      {
+        "id": 185657,
+        "idMal": 60548,
+        "title": {
+          "romaji": "Skip to Loafer 2nd Season",
+          "english": "Skip and Loafer Season 2",
+          "native": "スキップとローファー 2nd season"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Comedy",
+          "Romance",
+          "Slice of Life"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 4,
+          "day": null
+        },
+        "description": "The second season of <i>Skip to Loafer</i>.",
+        "siteUrl": "https://anilist.co/anime/185657"
+      },
+      {
+        "id": 197620,
+        "idMal": 62312,
+        "title": {
+          "romaji": "SEKIRO: NO DEFEAT",
+          "english": "Sekiro: No Defeat",
+          "native": "SEKIRO: NO DEFEAT"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": 8,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy",
+          "Supernatural"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 1,
+          "day": null
+        },
+        "description": "The time is Sengoku.<br>\n<br>\nJapan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth and ancient mystery. Two decades after Sword Saint Isshin Ashina reclaimed the region in a brutal coup, a new threat emerges from within: The Interior Ministry. Desperate to protect his homeland, Isshin's grandson Genichiro turns to forbidden powers. The only hope lies in a kidnapped boy — the Divine Heir — and his silent protector: a loyal shinobi known only as Sekiro.<br>\n<br>\nThis is the story of a lord and his retainer — and their quest to restore balance to a nation on the edge.<br>\n<br>\n(Source: Crunchyroll)",
+        "siteUrl": "https://anilist.co/anime/197620"
+      },
+      {
+        "id": 209963,
+        "idMal": 63820,
+        "title": {
+          "romaji": "Yuusha Kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku 2nd Season",
+          "english": "Sentenced to Be a Hero Season 2",
+          "native": "勇者刑に処す 懲罰勇者9004隊刑務記録 第2期"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Drama",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "The second season of <i>Yuusha Kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku</i>.",
+        "siteUrl": "https://anilist.co/anime/209963"
+      },
+      {
+        "id": 161410,
+        "idMal": 54440,
+        "title": {
+          "romaji": "Lycoris Recoil (Shinsaku Animation)",
+          "english": null,
+          "native": "リコリス・リコイル 新作アニメーション"
+        },
+        "format": null,
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "<i>Lycoris Recoil</i> new anime project.<br><br>\n\n<i>Note: Title and Relations are provisional and will be updated when more info is announced.</i>",
+        "siteUrl": "https://anilist.co/anime/161410"
+      },
+      {
+        "id": 217331,
+        "idMal": 63129,
+        "title": {
+          "romaji": "Tensei Shitara Slime Datta Ken 4th Season Part 3",
+          "english": null,
+          "native": "転生したらスライムだった件 第4期 第3クール"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 7,
+          "day": null
+        },
+        "description": "Part 3 of <i>Tensei Shitara Slime Datta Ken 4th Season</i>.<br><br>\n<i>Note: Being the third cour of the season, it is labeled \"Part 3\".</i>",
+        "siteUrl": "https://anilist.co/anime/217331"
+      },
+      {
+        "id": 205081,
+        "idMal": 63212,
+        "title": {
+          "romaji": "Kaguya-sama wa Kokurasetai: Kanketsu-hen",
+          "english": null,
+          "native": "かぐや様は告らせたい 完結編"
+        },
+        "format": "MOVIE",
+        "status": "NOT_YET_RELEASED",
+        "episodes": 1,
+        "averageScore": null,
+        "genres": [
+          "Comedy",
+          "Psychological",
+          "Romance",
+          "Slice of Life"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "Theatrical conclusion of <i>Kaguya-sama wa Kokurasetai</i>, based on an original story written by Aka Akasaka.<br><br>\n\n<i>Note: Title and relations are provisional and subject to change.</i>",
+        "siteUrl": "https://anilist.co/anime/205081"
+      },
+      {
+        "id": 199342,
+        "idMal": 62584,
+        "title": {
+          "romaji": "Hikaru ga Shinda Natsu 2nd Season",
+          "english": null,
+          "native": "光が死んだ夏 第二期"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Horror",
+          "Mystery",
+          "Psychological",
+          "Supernatural",
+          "Thriller"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "The second season of <i>Hikaru ga Shinda Natsu</i>.",
+        "siteUrl": "https://anilist.co/anime/199342"
+      },
+      {
+        "id": 154765,
+        "idMal": null,
+        "title": {
+          "romaji": "Genshin",
+          "english": null,
+          "native": "原神"
+        },
+        "format": null,
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Adventure",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "A long-term collaboration project with studio ufotable for the video game Genshin Impact. Let's step into this vast magical world of adventure together!",
+        "siteUrl": "https://anilist.co/anime/154765"
+      },
+      {
+        "id": 213477,
+        "idMal": 64463,
+        "title": {
+          "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 5th Season",
+          "english": null,
+          "native": "ようこそ実力至上主義の教室へ 5th Season"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Drama",
+          "Psychological"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "The fifth season of <i>Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e</i>.",
+        "siteUrl": "https://anilist.co/anime/213477"
+      },
+      {
+        "id": 153676,
+        "idMal": 52750,
+        "title": {
+          "romaji": "SK∞ 2nd Season",
+          "english": null,
+          "native": "SK∞ エスケーエイト 第2期"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Sports"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "The second season of <i>SK∞ (Sk8 the Infinity)</i>. <br><br>\n<i>Note: Aniplex revealed during the \"Sk8 Masquerade of Love\" event that a new anime project for the original television anime SK∞ is in the works. Much later, revealed at the end of the \"∞WEEK\" special event, an OVA was announced alongside a second season.",
+        "siteUrl": "https://anilist.co/anime/153676"
+      },
+      {
+        "id": 199185,
+        "idMal": 62564,
+        "title": {
+          "romaji": "Tate no Yuusha no Nariagari Season 5",
+          "english": null,
+          "native": "盾の勇者の成り上がり Season 5"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": null,
+          "day": null
+        },
+        "description": "The fifth season of <i> Tate no Yuusha no Nariagari.</i>",
+        "siteUrl": "https://anilist.co/anime/199185"
+      },
+      {
+        "id": 204747,
+        "idMal": 63193,
+        "title": {
+          "romaji": "One Punch Man 3 Part 2",
+          "english": "One Punch Man Season 3 Part 2",
+          "native": "ワンパンマン 第3期第2クール"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Comedy",
+          "Sci-Fi",
+          "Supernatural"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 1,
+          "day": null
+        },
+        "description": "The second cour of the third season of <i>One Punch Man</i>.",
+        "siteUrl": "https://anilist.co/anime/204747"
+      },
+      {
+        "id": 181951,
+        "idMal": 59928,
+        "title": {
+          "romaji": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season",
+          "english": null,
+          "native": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 2期"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Adventure",
+          "Fantasy",
+          "Romance"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": null,
+          "day": null
+        },
+        "description": "The second season of <i>Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF</i>.",
+        "siteUrl": "https://anilist.co/anime/181951"
+      },
+      {
+        "id": 199404,
+        "idMal": 62589,
+        "title": {
+          "romaji": "Blue Lock: NEO EGOIST LEAGUE",
+          "english": "BLUE LOCK NEO EGOIST LEAGUE",
+          "native": "ブルーロック ネオ・エゴイストリーグ"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Drama",
+          "Sports"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "The third season of <i>Blue Lock</i>.\n<br><br>",
+        "siteUrl": "https://anilist.co/anime/199404"
+      },
+      {
+        "id": 219282,
+        "idMal": 65302,
+        "title": {
+          "romaji": "Bocchi the Rock!: Hoshi no Ashiato",
+          "english": null,
+          "native": "ぼっち・ざ・ろっく！星のあしあと"
+        },
+        "format": "MOVIE",
+        "status": "NOT_YET_RELEASED",
+        "episodes": 1,
+        "averageScore": null,
+        "genres": [
+          "Music",
+          "Slice of Life"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": null,
+          "day": null
+        },
+        "description": "<b>BEFORE KESSOKU BAND EVER EXISTED—<br>\nA STORY OF TWO SISTERS' DREAMS, BEGINNING WITH A FAREWELL.</b><br><br>\n\nA new movie for <i>Bocchi the Rock!</i><br><br>\n\n(Source: Bocchi the Rock! Official Site)",
+        "siteUrl": "https://anilist.co/anime/219282"
+      },
+      {
+        "id": 162561,
+        "idMal": 54688,
+        "title": {
+          "romaji": "NARUTO×NINKU",
+          "english": null,
+          "native": "NARUTO-ナルト-×NINKU-忍空-"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": 4,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "<i>\"I'm heading out on a mission for the ages, ya hear me?!\"</i>\n<br><br>\nTeam 7 members Naruto, Sasuke, and Sakura are given a mission by Kakashi.\nSince Kakashi cannot participate himself, Naruto is appointed acting leader.\nAs a result of this decision, Naruto is fully motivated to make the mission a success.\nHowever, on the way, Team 7 finds themselves lost in another world.<br><br>\nWhat appears before the bewildered trio is a boy with a face resembling a frog's, named Fūsuke.\nWhat awaits them in this strange new world?\n<br><br>\n(Source: NARUTO x NINKŪ Official Site) <br><br>\n<i>Note: The official website for the <i>NARUTO</i> anime franchise announced a new anime project: to air four \"brand-new\" episodes to celebrate the TV anime's 20th anniversary back in 2022. <br><br>(Source: Anime News Network, edited) </i>",
+        "siteUrl": "https://anilist.co/anime/162561"
+      },
+      {
+        "id": 185543,
+        "idMal": 60525,
+        "title": {
+          "romaji": "Nozomanu Fushi no Boukensha 2nd Season",
+          "english": null,
+          "native": "望まぬ不死の冒険者 第2期"
+        },
+        "format": "ONA",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "The second season of <i>Nozomanu Fushi no Boukensha</i>.",
+        "siteUrl": "https://anilist.co/anime/185543"
+      },
+      {
+        "id": 213752,
+        "idMal": 64524,
+        "title": {
+          "romaji": "MARRIAGETOXIN 2nd Season",
+          "english": null,
+          "native": "マリッジトキシン 第2期"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Romance"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 1,
+          "day": null
+        },
+        "description": "The second season of <i>MARRIAGETOXIN</i>.",
+        "siteUrl": "https://anilist.co/anime/213752"
+      },
+      {
+        "id": 126016,
+        "idMal": 56836,
+        "title": {
+          "romaji": "AKIRA (Shin Anime)",
+          "english": null,
+          "native": "アキラ (新アニメ)"
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Drama",
+          "Horror",
+          "Psychological",
+          "Sci-Fi",
+          "Supernatural"
+        ],
+        "startDate": {
+          "year": null,
+          "month": null,
+          "day": null
+        },
+        "description": "Announced at Anime Expo 2019, the project is meant to be a complete adaptation of Ootomo Katsuhiro's post-apocalyptic cyberpunk manga <i>AKIRA</i>.",
+        "siteUrl": "https://anilist.co/anime/126016"
+      }
+    ]
+  }
+}

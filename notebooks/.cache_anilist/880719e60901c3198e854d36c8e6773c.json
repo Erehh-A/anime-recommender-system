@@ -1,0 +1,21 @@
+{
+  "Media": {
+    "id": 1,
+    "idMal": 1,
+    "title": {
+      "romaji": "Cowboy Bebop",
+      "english": "Cowboy Bebop"
+    },
+    "format": "TV",
+    "status": "FINISHED",
+    "episodes": 26,
+    "averageScore": 86,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "siteUrl": "https://anilist.co/anime/1"
+  }
+}

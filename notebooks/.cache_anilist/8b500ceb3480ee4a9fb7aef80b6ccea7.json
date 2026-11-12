@@ -1,0 +1,122 @@
+{
+  "Page": {
+    "pageInfo": {
+      "total": 5000,
+      "hasNextPage": true
+    },
+    "media": [
+      {
+        "id": 172463,
+        "idMal": 57658,
+        "title": {
+          "romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+          "english": "JUJUTSU KAISEN Season 3: The Culling Game Part 1"
+        },
+        "format": "TV",
+        "status": "FINISHED",
+        "episodes": 12,
+        "averageScore": 86,
+        "genres": [
+          "Action",
+          "Drama",
+          "Supernatural"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 1,
+          "day": 9
+        }
+      },
+      {
+        "id": 147105,
+        "idMal": 51553,
+        "title": {
+          "romaji": "Tongari Boushi no Atelier",
+          "english": "Witch Hat Atelier"
+        },
+        "format": "ONA",
+        "status": "FINISHED",
+        "episodes": 13,
+        "averageScore": 85,
+        "genres": [
+          "Adventure",
+          "Drama",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 4,
+          "day": 6
+        }
+      },
+      {
+        "id": 182255,
+        "idMal": 59978,
+        "title": {
+          "romaji": "Sousou no Frieren 2nd Season",
+          "english": "Frieren: Beyond Journey’s End Season 2"
+        },
+        "format": "TV",
+        "status": "FINISHED",
+        "episodes": 10,
+        "averageScore": 87,
+        "genres": [
+          "Adventure",
+          "Drama",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 1,
+          "day": 16
+        }
+      },
+      {
+        "id": 166613,
+        "idMal": 55825,
+        "title": {
+          "romaji": "Jigokuraku 2nd Season",
+          "english": "Hell’s Paradise Season 2"
+        },
+        "format": "TV",
+        "status": "FINISHED",
+        "episodes": 12,
+        "averageScore": 82,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Mystery",
+          "Supernatural"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 1,
+          "day": 11
+        }
+      },
+      {
+        "id": 178789,
+        "idMal": 59193,
+        "title": {
+          "romaji": "Mushoku Tensei III: Isekai Ittara Honki Dasu",
+          "english": "Mushoku Tensei: Jobless Reincarnation Season 3"
+        },
+        "format": "TV",
+        "status": "FINISHED",
+        "episodes": 14,
+        "averageScore": 86,
+        "genres": [
+          "Adventure",
+          "Drama",
+          "Ecchi",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 7,
+          "day": 4
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "Page": {
+    "pageInfo": {
+      "total": 5000,
+      "hasNextPage": true
+    },
+    "media": [
+      {
+        "id": 21,
+        "idMal": 21,
+        "title": {
+          "romaji": "ONE PIECE",
+          "english": "ONE PIECE"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 87,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Drama",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 1999,
+          "month": 10,
+          "day": 20
+        }
+      },
+      {
+        "id": 195516,
+        "idMal": 61987,
+        "title": {
+          "romaji": "Kusuriya no Hitorigoto 3rd Season",
+          "english": "The Apothecary Diaries Season 3"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 12,
+        "averageScore": 85,
+        "genres": [
+          "Drama",
+          "Mystery"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 2
+        }
+      },
+      {
+        "id": 195604,
+        "idMal": 61967,
+        "title": {
+          "romaji": "Black Clover 2nd Season",
+          "english": "Black Clover Season 2"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 87,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 3
+        }
+      },
+      {
+        "id": 235,
+        "idMal": 235,
+        "title": {
+          "romaji": "Meitantei Conan",
+          "english": "Detective Conan"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 82,
+        "genres": [
+          "Adventure",
+          "Comedy",
+          "Mystery",
+          "Psychological"
+        ],
+        "startDate": {
+          "year": 1996,
+          "month": 1,
+          "day": 8
+        }
+      },
+      {
+        "id": 180136,
+        "idMal": 59741,
+        "title": {
+          "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+          "english": "The Exiled Heavy Knight Knows How to Game the System"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 26,
+        "averageScore": 67,
+        "genres": [
+          "Action",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 7,
+          "day": 3
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Media": {
+    "id": 1,
+    "idMal": 1,
+    "title": {
+      "romaji": "Cowboy Bebop",
+      "english": "Cowboy Bebop",
+      "native": "カウボーイビバップ"
+    },
+    "description": "Enter a world in the distant future, where Bounty Hunters roam the solar system. Spike and Jet, bounty hunting partners, set out on journeys in an ever struggling effort to win bounty rewards to survive.<br><br>\nWhile traveling, they meet up with other very interesting people. Could Faye, the beautiful and ridiculously poor gambler, Edward, the computer genius, and Ein, the engineered dog be a good addition to the group?",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "format": "TV",
+    "episodes": 26,
+    "averageScore": 86,
+    "status": "FINISHED",
+    "siteUrl": "https://anilist.co/anime/1"
+  }
+}

@@ -1,0 +1,1224 @@
+{
+  "Page": {
+    "pageInfo": {
+      "currentPage": 2,
+      "hasNextPage": true,
+      "total": 5000
+    },
+    "media": [
+      {
+        "id": 207809,
+        "idMal": 63489,
+        "title": {
+          "romaji": "Sora wa Akai Kawa no Hotori",
+          "english": "Red River",
+          "native": "天は赤い河のほとり"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 24,
+        "averageScore": 62,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Drama",
+          "Fantasy",
+          "Romance"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 7,
+          "day": 8
+        },
+        "description": "After a mysterious hand drags her beneath a puddle, modern Japanese teenager Yuri awakens in the Hittite Empire of the 14th century BCE. Thrust into a deadly struggle for the throne, she joins Prince Kail to battle assassins, outwit royal conspiracies, and survive a world at war. As her exploits earn her renown as the goddess Ishtar, Yuri must choose between her old life and an uncertain future.\n<br><br>\n(Source: Crunchyroll)",
+        "siteUrl": "https://anilist.co/anime/207809"
+      },
+      {
+        "id": 199007,
+        "idMal": 62524,
+        "title": {
+          "romaji": "#Zombie Sagashitemasu",
+          "english": "#I'm Looking For a Zombie",
+          "native": "#ゾンビさがしてます"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 12,
+        "averageScore": 58,
+        "genres": [
+          "Action",
+          "Comedy",
+          "Horror",
+          "Mystery",
+          "Supernatural"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 3
+        },
+        "description": "It may be a ruined city ravaged by zombies, but to Aki and her friends, it’s amazing! Having grown up only hearing stories of the old world and the mysterious outbreak that wiped out humanity, she sets off with her childhood friends in search of her missing father. Things quickly become a fight for survival outside the safety of their small village, yet they’ve never felt more alive.\n<br><br>\n(Source: Crunchyroll)",
+        "siteUrl": "https://anilist.co/anime/199007"
+      },
+      {
+        "id": 132203,
+        "idMal": 48755,
+        "title": {
+          "romaji": "Imaizumin-chi wa Douyara Gal no Tamariba ni Natteru Rashii",
+          "english": "Imaizumi's house seems to be a gathering place for gals",
+          "native": "今泉ん家はどうやらギャルの溜まり場になってるらしい"
+        },
+        "format": "OVA",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 77,
+        "genres": [
+          "Hentai"
+        ],
+        "startDate": {
+          "year": 2021,
+          "month": 8,
+          "day": 6
+        },
+        "description": "Some gyarus have decided to use Imaizumi's house as a gathering spot to play video games and eat snacks. When Reina gets bored with video games, she sets her sights on another toy in the house: Imaizumi himself...<br>\n<br>\n(Source: Fakku!)",
+        "siteUrl": "https://anilist.co/anime/132203"
+      },
+      {
+        "id": 213657,
+        "idMal": 64503,
+        "title": {
+          "romaji": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+          "english": "Mission: Yozakura Family Season 2 Part 2",
+          "native": "夜桜さんちの大作戦 第2期 第2クール"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 73,
+        "genres": [
+          "Action",
+          "Comedy",
+          "Romance"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 11
+        },
+        "description": "The second cour of the second season of <i>Yozakura-san Chi no Daisakusen</i>.",
+        "siteUrl": "https://anilist.co/anime/213657"
+      },
+      {
+        "id": 101184,
+        "idMal": 36064,
+        "title": {
+          "romaji": "Fate/Grand Order CMs",
+          "english": "Fate/Grand Order CMs",
+          "native": "Fate/Grand Order CMs"
+        },
+        "format": "SPECIAL",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 72,
+        "genres": [
+          "Action",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2014,
+          "month": 12,
+          "day": 27
+        },
+        "description": "Assorted commercials for the Fate/Grand Order mobile RPG. These short animations are aired on TV and posted to Type-Moon's official YouTube channel, and advertise the game itself or promote a new in-game event. The animation is unique to these commercials and is not present in the game nor in the Fate/Grand Order series.\n<br><br>\nThe list of the commercials is as follows (note that CMs without animation are not present and, for the ones with long and short versions, the longer version is taken into consideration)\n<br><br>\n1) Fate/Grand Order TV-CM 第1弾 (27 Dec 2014)\n<br>\n2) Fate/Grand Order TV-CM 第2弾 (27 June 2015)\n<br>\n3) Fate/Grand Order TV-CM 第3弾 (6 Nov 2015)\n<br>\n4) Fate/Grand Order TV-CM 第4弾 (30 Dec 2015)\n<br>\n5)『Fate/Grand Order』×『空の境界』コラボCM (19 Feb 2016)\n<br>\n6) Fate/Grand Order TV-CM 第5弾 (25 Mar 2016)\n<br>\n7) 「Fate/Accel Zero Order」告知CM (20 Apr 2016)\n<br>\n8) Fate/Grand Order TV-CM 第6弾 (6 July 2016)\n<br>\n9) 夏だ！ 海だ！ FGO 2016 Summer TVCM (8 Aug 2016)\n<br>\n10) 『魔法少女紀行 ～プリズマ・コーズ～』告知CM\n<br>\n11) TVCM 第7弾 (6 Dec 2016)\n<br>\n12) TVCM 第8弾 (22 Feb 2017)\n<br>\n13) Fate/EXTRA CCC×Fate/Grand Order GW･EXスペシャルイベント「BBちゃんの逆襲/電子の海で会いましょう！」告知CM (26 Apr 2017)\n<br>\n14) TVCM 第9弾 (28 June 2017)\n<br>\n15) デッドヒート･サマーレース！TVCM (5 Aug 2017)\n<br>\n16) 「Fate Grand Order」TVCM 第10弾 (16 Oct 2017)\n<br>\n17) 亜種特異点Ⅳ 禁忌降臨庭園 セイレム TVCM (28 Nov 2017)\n<br>\n18) Fate/Grand Order -Cosmos in the Lostbelt-」永久凍土帝国 アナスタシア 30秒CM (3 Apr 2018)\n<br>\n19) Fate/Apocrypha × Fate/Grand Order スペシャルイベント「Apocrypha/Inheritance of Glory」告知CM (18 May 2018)\n<br>\n20) ぐだぐだ帝都聖杯奇譚 告知CM (6 June 2018)\n<br>\n21) Lostbelt No.2 無間氷焔世紀 ゲッテルデメルング 消えぬ炎の快男児 30秒TVCM (18 July 2018)\n<br>\n22) サーヴァント･サマー･フェスティバル！ 告知CM (7 Aug 2018)\n<br>\n23) Fate/Grand Order TVCM (5 Sept 2018)\n<br>\n24) Lostbelt No.3 人智統合真国 シン 30秒CM (30 Nov 2018)\n<br>\n25) 期間限定イベント 徳川廻天迷宮 大奥 TVCM (27 Mar 2019)\n<br>\n26) Fate/Grand Order TVCM (17 Apr 2019)\n<br>\n27) Lostbelt No.4 創世滅亡輪廻 ユガ･クシェートラ 30秒CM (15 June 2019)\n<br>\n28) オール信長総進撃 ぐだぐだファイナル本能寺2019 30秒告知CM (3 July 2019)\n<br>\n29) 見参！ラスベガス御前試合 水着剣豪七色勝負！告知CM (14 Aug 2019)\n<br>\n30) Fate/Grand Order TVCM (21 Sept 2019)\n<br>\n31) セイバーウォーズ２ ～始まりの宇宙へ～ TVCM (26 Oct 2019)\n<br>\n32) クリスマス2019 ナイチンゲールのクリスマス･キャロル TVCM (4 Dec 2019)\n<br>\n33) Lostbelt No.5 神代巨神海洋 アトランティス 30秒CM (18 Dec 2019)\n<br>\n34) Fate/Grand Order TVCM (13 Feb 2020)\n<br>\n35) Lostbelt No.5 星間都市山脈 オリュンポス 30秒CM (9 Apr 2020)\n<br>\n36) Fate/Requiem×Fate/Grand Orderコラボレーションイベント「『Fate/Requiem』盤上遊戯黙示録」TVCM (25 May 2020)\n<br>\n37)「サーヴァント･サマーキャンプ！ ～カルデア･スリラーナイト～」告知CM (14 Aug 2020)\n<br>\n38)「超古代新選組列伝 ぐだぐだ邪馬台国 2020」告知CM フルver. (9 Oct 2020)\n<br>\n39)「虚数大海戦イマジナリ･スクランブル ～ノーチラス浮上せよ～」告知CM 30秒ver. (9 Nov 2020)\n<br>\n40) 第2部 第5.5章「地獄界曼荼羅 平安京 轟雷一閃」 30秒CM (2 Dec 2020)\n<br>\n41) 期間限定イベント「栄光のサンタクロース･ロード ～封じられたクリスマスプレゼント～」 TVCM (15 Dec 2020)\n<br>\n42) Fate/Grand Order Waltz in the MOONLIGHT/LOSTROOM×FGOコラボレーションイベント「輝け！ グレイルライブ！！ ～鶴のアイドル恩返し～」告知TVCM (26 Apr 2021)\n<br>\n43) Lostbelt No.6 妖精円卓領域 アヴァロン･ル･フェ TVCM (11 June 2021)\n<br>\n44) Lostbelt No.6 妖精円卓領域 アヴァロン･ル･フェ(後編) TVCM (14 July 2021)\n<br>\n45)「カルデア･サマーアドベンチャー！ ～夢追う少年と夢見る少女～」告知TVCM (8 Sept 2021)\n<br>\n46) ハロウィン･ライジング！ ～砂塵の女王と暗黒の使徒～ (20 Oct 2021)\n<br>\n47) 昭和キ神計画 ぐだぐだ龍馬危機一髪！ 消えたノッブヘッドの謎 (17 Nov 2021)\n<br>\n48) 期間限定イベント「非霊長生存圏 ツングースカ･サンクチュアリ」(18 Dec 2021)\n<br>\n49) マンガで分かる！Fate/Grand Order×Fate/Grand Orderコラボレーションイベント「連続活劇神話 ミシシッピ･ミササイザーズ」TVCM (27 Apr 2022)\n<br>\n50)「アークティック･サマーワールド！ ～カルデア真夏の魔園観光～」告知TVCM (10 Aug 2022)\n<br>\n51) Fate/Grand Order「ぶっちぎり茶の湯バトル ぐだぐだ新邪馬台国 地獄から帰ってきた男」告知TVCM (14 Sep 2022)\n<br>\n52) Lostbelt No.7 黄金樹海紀行 ナウイ･ミクトラン 15秒TVCM (24 Dec 2022)\n<br>\n53) Fate/Grand Order Arcade × Fate/Grand Order コラボレーションイベント「螺旋証明世界 リリムハーロット」TVCM (26 Apr 2023)\n<br>\n54) 「奏章Ⅰ 虚数羅針内界 ペーパームーン」 告知TVCM (18 June 2023)\n<br>\n55) ｢サーヴァント･サマー･フェスティバル2023！｣告知TVCM (10 Aug 2023)\n<br>\n56) 「聖杯戦線 ～白天の城、黒夜の城～」告知TVCM (25 Oct 2023)\n<br>\n57) 「激走！川中島24時 ぐだぐだ超五稜郭 殺しのサインはM51」告知TVCM (29 Nov 2023)\n<br>\n58) Fate/Samurai Remnant×Fate/Grand Orderコラボレーションイベント「盈月剣風帖」TVCM (13 Jan 2024)\n<br>\n59) 「奏章Ⅱ 不可逆廃棄孔 イド」 告知TVCM (20 Mar 2024)\n<br>\n60) Fate/Grand Order アニメCM 「踊るドラゴン･キャッスル！ ～深海の姫君とふたつの宝玉～」告知 (28 Jun 2024)\n<br>\n61)ＢＢプレゼンツ☆セレブサマー･エクスペリエンス！ ～逆襲のドバイ～ (14 Aug 2024)\n<br>\n62) 奏章Ⅲ 新霊長後継戦 アーキタイプ･インセプション (28 Aug 2024)\n<br>\n63) 「ぶち壊せ！ ミステリーハウス・クラフターズ ～星の鉱員と日の出の翼～」告知TVCM (13 Nov 2024)\n<br>\n64) 「ポホヨラのクリスマス・イブ 夢見るサンタとくるみ割り人形」告知TVCM (8 Dec 2024)\n<br>\n65) 「育て！ マイ・リトル・ドラゴン ～鱗ある者たちの見る幻想～」告知TVCM (11 Jan 2025)\n<br>\n66) Fate/Grand Order「春の新米マスター応援キャンペーン2025！」告知アニメCM (28 Mar 2025)\n<br>\n67) 「奏章Ⅳ 人類裁決法廷 トリニティ･メタトロニオス」告知TVCM フル30秒ver. (30 Apr 2025)\n<br>\n68) Fate/Grand Order「冠位戴冠戦：Saber」告知アニメCM (21 May 2025)\n<br>\n69) 「落涙の翼」告知TVCM (4 Jun 2025)\n<br>\n70) インドラの大試練 ～巡るブロークン・スカイ～ (2 July 2025)\n<br>\n71) Fate/Grand Order アニメCM 10周年告知 (3 Aug 2025)\n<br>\n72) 「カルデア･Ｕ－サマーアイランド ～大統領は夏の夢を見るか？～」告知TVCM (13 Aug 2025)\n<br>\n73) 「失われた創世(ヴァニッシュド･ビギニング) 未来からの方舟」告知TVCM (5 Sept 2025)\n<br>\n74) 「幕末チャンバラ神話 ぐだぐだ新選組･ジ･エンド REVENGE OF MAKOTO」告知TVCM フル30秒ver. (24 Sept 2025)\n<br>\n75) 「ファイナル･ハロウィン2025 ～パンプキンプラネットに輝く歌姫～」告知TVCM (22 Oct 2025)\n<br>\n76) Fate/Grand Order「第2部 終章_序」告知TVCM (2 Dec 2025)\n<br>\n77) Fate/Grand Order「第2部 終章」告知TVCM 30秒ver. (18 Dec 2025)\n<br>\n78) Fate/Grand Order 2026年お正月CM (31 Dec 2025)\n<br>\n79)「カルデアン･フロラリア あなたの花が咲く頃に」告知TVCM (17 Jan 2026)\n<br>\n80) Fate/Grand Order TVCM 「アフタータイム･バレンタイン2026 〜お⺟さんチョコの謎〜」告知 (8 Feb 2026)\n<br>\n81) Fate/Grand Order TVCM 「CBC2026 マイ･カインド･オブ･アブダクション 〜ふたりのモレーと果てなき遺産〜」告知 (7 Mar 2026)\n<br>\n82) Fate/strange Fake × Fate/Grand Orderコラボレーションイベント「偽典共鳴幻想 スノーフィールド」CM Web ver. (1 May 2026)\n<br>\n83) 「？？？編 郷愁永巡刻盤 パスト･カルデア」告知TVCM 30秒ver. (3 June 2026)\n<br>\n84) 「春の終わりに君を待つ」告知CM Web ver. (1 July 2026)",
+        "siteUrl": "https://anilist.co/anime/101184"
+      },
+      {
+        "id": 209499,
+        "idMal": 63751,
+        "title": {
+          "romaji": "TANK CHAIR: Sensha Isu",
+          "english": "TANK CHAIR",
+          "native": "TANK CHAIR-戦車椅子-"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 61,
+        "genres": [
+          "Action",
+          "Sci-Fi"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 4
+        },
+        "description": "Shizuka takes on the most dangerous of assassin jobs, but she's not the one doing the killing. Rather, it's her brother, Nagi, a strong assassin who took a bullet to protect his sister, leaving him in a comatose state and having to use a wheelchair. However, Shizuka has figured out the key to waking her brother up: he must be faced with killing intent! Thus begins a violent journey of recovery, battling the most dangerous foes!\n<br><br>\n(Source: Kodansha USA)",
+        "siteUrl": "https://anilist.co/anime/209499"
+      },
+      {
+        "id": 8687,
+        "idMal": 8687,
+        "title": {
+          "romaji": "Doraemon (2005)",
+          "english": null,
+          "native": "ドラえもん (2005)"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 77,
+        "genres": [
+          "Adventure",
+          "Comedy",
+          "Sci-Fi"
+        ],
+        "startDate": {
+          "year": 2005,
+          "month": 4,
+          "day": 15
+        },
+        "description": "A new Doraemon series produced by the same team as the 1979 series (in association with Studio Pierrot) with new voice actors and staff and updated character designs.",
+        "siteUrl": "https://anilist.co/anime/8687"
+      },
+      {
+        "id": 203275,
+        "idMal": 63045,
+        "title": {
+          "romaji": "Demons' Crest",
+          "english": "Devils' Crest",
+          "native": "デモンズ・クレスト"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 50,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 11,
+          "day": 6
+        },
+        "description": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n<br><br>\n(Source: Yen Press)",
+        "siteUrl": "https://anilist.co/anime/203275"
+      },
+      {
+        "id": 187316,
+        "idMal": 61140,
+        "title": {
+          "romaji": "Gensou Suikoden",
+          "english": null,
+          "native": "幻想水滸伝"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 23,
+        "averageScore": 58,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 3
+        },
+        "description": "Two young boys... the hero, Riliu, and his best friend Jowy, were members of a youth brigade of their home nation, the Highland Kingdom - a powerful military nation located in the north-east of the Dunan region.<br><br>\n\nThe two of them looked up at the same starry skies, slept in the same tent, and believed in the same future. Once the fighting was over, and the night ended, their daily lives were sure to return.<br><br>\n\nContrary to their hopes, the two boys become swept up in the whirlpool of fate, guided by the flames of war.<br><br>\n\nThe powerless boys reached for, and grasped immense power. As the 108 stars shine brightly in the murky horizon, the boys step forward, each with their own beliefs for an answer-less question.<br><br>\n\n(Source: Official Website, translated)<br><br>\n\n<i>Note: The first episode aired with a runtime of ~50 minutes as opposed to the standard 24 minute long episode.</i>",
+        "siteUrl": "https://anilist.co/anime/187316"
+      },
+      {
+        "id": 206774,
+        "idMal": 63381,
+        "title": {
+          "romaji": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onnanoko wo Ippai Click Shimasu",
+          "english": "Now That I Can Control Reality With A Mouse Cursor, I'm Gonna Click Away On The Girls!",
+          "native": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす"
+        },
+        "format": "TV_SHORT",
+        "status": "RELEASING",
+        "episodes": 8,
+        "averageScore": 51,
+        "genres": [
+          "Ecchi",
+          "Romance",
+          "Supernatural"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 5
+        },
+        "description": "What if you could control reality with a mouse cursor?\n<br><br>\nOne day during class, Takumi— an otaku — notices his mouse cursor has sprung out of the screen.\n<br><br>\nPanicked, he asks his childhood friend Mone, sitting next to him, to take a look, only to be brushed off...\n<br><br>\nOnce Takumi realizes he could actually control it himself, he uses the mouse cursor— visible only to him— to slip it in between Mone's clothes and starts clicking away...\n<br><br>\nHere's Japan’s (probably) first new genre of romcom, \"Clicking Away at a Gyaru Who's Mean to Otakus with a Mouse Cursor\"!\n<br><br>\n(Source: Official Site)\n<br><br>\n<i>Note: Episode 1 receives an advanced distribution on AnimeFesta on September 11th, 2026. The start date reflects the start of the regular series broadcasting.</i>",
+        "siteUrl": "https://anilist.co/anime/206774"
+      },
+      {
+        "id": 160803,
+        "idMal": 54344,
+        "title": {
+          "romaji": "Mahou Shoujo Ikusei Keikaku: restart",
+          "english": "MAGICAL GIRL RAISING PROJECT restart",
+          "native": "魔法少女育成計画 restart"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 61,
+        "genres": [
+          "Action",
+          "Fantasy",
+          "Mahou Shoujo",
+          "Thriller"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 6
+        },
+        "description": "Some magical girls fight. Others do not. Chosen by the mysterious Land of Magic, which exists unbeknownst to the rest of the world, magical girls are each granted a unique power. Pechka, whose magic makes food delicious, is forced to take part in a mysterious virtual game together with 16 unfamiliar magical girls, each with her own distinctive personality. It was supposed to be a safe training exercise designed to improve their magical abilities. But instead, it marks the beginning of a carefully orchestrated nightmare - a forbidden trial. A new Magical Girl Raising Project has begun.<br><br>\n\n(Source: OceanVeil)",
+        "siteUrl": "https://anilist.co/anime/160803"
+      },
+      {
+        "id": 200294,
+        "idMal": 62696,
+        "title": {
+          "romaji": "Choujun! Choujou Senpai",
+          "english": "Super Psychic Policeman Chojo",
+          "native": "超巡！超条先輩"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 12,
+        "averageScore": 65,
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 6
+        },
+        "description": "The ultimate police duo is here to keep the peace! Rookie officer Nao just joined the force. She’s got a black belt in judo and earned the nickname “Gorilla” for her insane strength. Then there’s her partner Chojo, who wields every psychic power imaginable. But for a guy who can read minds, he still can’t seem to read the room. Now, these two are taking on crime together in Chinjuku.\n<br><br>\n(Source: Crunchyroll)",
+        "siteUrl": "https://anilist.co/anime/200294"
+      },
+      {
+        "id": 212799,
+        "idMal": 64326,
+        "title": {
+          "romaji": "Marronnier Oukoku no Shichinin no Kishi",
+          "english": "The Seven Knights of the Marronnier Kingdom",
+          "native": "マロニエ王国の七人の騎士"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 20,
+        "averageScore": 69,
+        "genres": [
+          "Drama",
+          "Fantasy",
+          "Romance"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 3
+        },
+        "description": "At the heart of a continent of eight kingdoms lies the Marronnier Kingdom. Its general, Baribara, has seven sons, each with a unique gift and serving as a knight commander. Bound by a single noble cause of heroically rescuing a princess someday, the brothers set out as goodwill ambassadors to the seven neighboring kingdoms. What encounters, trials, and destinies await them in these unknown lands?\n<br><br>\n(Source: Amazon Prime Video)",
+        "siteUrl": "https://anilist.co/anime/212799"
+      },
+      {
+        "id": 203473,
+        "idMal": 63053,
+        "title": {
+          "romaji": "Kyoufu Collector",
+          "english": "HORROR COLLECTOR",
+          "native": "恐怖コレクター"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 12,
+        "averageScore": 51,
+        "genres": [
+          "Horror",
+          "Mystery",
+          "Supernatural"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 10
+        },
+        "description": "Urban legends come to life…Everyone’s heard an urban legend before, but few have ever come face-to-face with one. These phenomena are everywhere, existing in the shadows of reality. More and more of them have been appearing in the wake of the faceless kid sighted all over Japan. If you see her or one of the urban legends she brings―pray the boy in the red hood finds you before it’s too late. You won’t stand a chance on your own. But with his help, you may just live to see another day…\n<br><br>\n(Source: Yen Press)",
+        "siteUrl": "https://anilist.co/anime/203473"
+      },
+      {
+        "id": 202957,
+        "idMal": 63042,
+        "title": {
+          "romaji": "Meitantei Precure!",
+          "english": "Star Detective Precure!",
+          "native": "名探偵プリキュア！"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 51,
+        "averageScore": 76,
+        "genres": [
+          "Mahou Shoujo",
+          "Mystery"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 2,
+          "day": 1
+        },
+        "description": "Anna Akechi is a second-year junior high student living in Makoto Mirai Town. On her 14th birthday, she has a chance encounter with a fairy named Pochitan, and a magical pendant caused her to travel back in time from 2027 to 1999! In the Makoto Mirai Town 28 years in the past, Anna meets Mikuru Kobayashi, a girl her age who wants to become a great detective.<br>\n<br>\nMeanwhile, people in town are in trouble as their prized possessions are being stolen from under their noses - the cause being a group of Phantom Thieves. To stop them, Anna and Mikuru turn into Precures! Maybe if they solve these mysteries, Anna can find her way back to her own time?<br>\n<br>\n(Source: Official Website, translated)",
+        "siteUrl": "https://anilist.co/anime/202957"
+      },
+      {
+        "id": 137653,
+        "idMal": 55809,
+        "title": {
+          "romaji": "Xian Ni",
+          "english": "Renegade Immortal",
+          "native": "仙逆"
+        },
+        "format": "ONA",
+        "status": "RELEASING",
+        "episodes": 180,
+        "averageScore": 83,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Drama",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2023,
+          "month": 9,
+          "day": 25
+        },
+        "description": "It tells the story of Wang Lin, an ordinary young man in the countryside, who is moved by his heart and cultivates against immortality. His pursuit is not only for longevity, but also for getting rid of the ants behind it. He firmly believed in human beings and entered the path of cultivation with mediocre qualifications. After experiencing ups and downs, with his wise mind, he gradually reached the pinnacle and became famous in the cultivation world with his own strength.<br>\n<br>\n(Source: WeTV)",
+        "siteUrl": "https://anilist.co/anime/137653"
+      },
+      {
+        "id": 209463,
+        "idMal": 63753,
+        "title": {
+          "romaji": "Kanata Kara",
+          "english": "From Far Away",
+          "native": "彼方から"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 69,
+        "genres": [
+          "Adventure",
+          "Fantasy",
+          "Romance"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 5
+        },
+        "description": "On her way home from school one day, Noriko is unexpectedly plunged into a strange and extraordinary fantasy world. Her troubles compound exponentially when she is rescued and befriended by a handsome young man by the name of Izark. He may be brave and courageous, but inside Izark lurks the darkest evil imaginable. And according to an ancient prophecy, Noriko possesses the power to unleash that evil. Now, inexorably bound together, these two unlikely allies must navigate a world both wondrous and hostile.\n<br><br>\n(Source: VIZ Media)",
+        "siteUrl": "https://anilist.co/anime/209463"
+      },
+      {
+        "id": 212667,
+        "idMal": 64298,
+        "title": {
+          "romaji": "Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa",
+          "english": "The Lonely Snow Widow and the Cursed Ring",
+          "native": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪"
+        },
+        "format": "ONA",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 64,
+        "genres": [
+          "Hentai",
+          "Supernatural"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 5
+        },
+        "description": "Widowed Snow Woman Meets Young Man...<br>\nIt's the modern world, where humans, yokai, and various other races coexist...<br>\nOne day, Satoru—who works as the apartment manager—ends up angering his secret crush, Mifuyu, a snow woman who lives in the same building. <br>\nEager to make amends, he uses a mysterious ring that is said to help in communicating with yokai. However, he finds himself hotly pursued by Mifuyu, who has suddenly become extremely forward.<br>\nA socially aloof widowed snow woman and a young adult male who wants to support her. What awaits them at the end of their repeated physical encounters, fueled by the ring’s power…?<br><br>\n\n(Source: Official Website)\n<br><br>\n<i>Note: Episode 1 receives an advance distribution on AnimeFesta on September 11th, 2026. The start date reflects the start of the regular series broadcasting.</i>",
+        "siteUrl": "https://anilist.co/anime/212667"
+      },
+      {
+        "id": 202079,
+        "idMal": 62907,
+        "title": {
+          "romaji": "Oji-san wa Kawaii Mono ga Osuki.",
+          "english": "Uncle's Obsession with Cute Things",
+          "native": "おじさんはカワイイものがお好き。"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 12,
+        "averageScore": 63,
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 4
+        },
+        "description": "By day, Mitsutaka Oji is the handsome, dependable boss everyone admires. By night, he dotes on his favorite mascot, Pugtaro, and indulges his secret obsession with all things cute! He's kept his double life hidden for years—but one unexpected encounter turns everything upside down and forces Oji to face his feelings head-on!\n<br><br>\n(Source: Crunchyroll)",
+        "siteUrl": "https://anilist.co/anime/202079"
+      },
+      {
+        "id": 129963,
+        "idMal": 47904,
+        "title": {
+          "romaji": "HOLOLIVE ALTERNATIVE Teaser PVs",
+          "english": null,
+          "native": "『ホロライブ・オルタナティブ』 ティザーPVs"
+        },
+        "format": "ONA",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 78,
+        "genres": [
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2021,
+          "month": 5,
+          "day": 21
+        },
+        "description": "<i>Welcome to an alternative world.</i> <br>\nAnother possibility for hololive: hololive △lternative<br><br>\n\n(Source: YouTube description)<br><br>\n\n<b>Includes:</b><br>\n<i>Note: A 30-second sneak peek of the first PV was previously released on February 17, 2021. </i> <br>\n1) 『ホロライブ・オルタナティブ』 ティザーPV（Fullver）/ [hololive Alternative] Teaser PV (full ver.), released May 21 2021.<br>\n2) 『ホロライブ・オルタナティブ』 2ndティザーPV / [hololive Alternative] 2nd Teaser, released June 11, 2022.\n\n",
+        "siteUrl": "https://anilist.co/anime/129963"
+      },
+      {
+        "id": 112936,
+        "idMal": 40658,
+        "title": {
+          "romaji": "○○ Kouhai",
+          "english": null,
+          "native": "○○交配"
+        },
+        "format": "OVA",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 70,
+        "genres": [
+          "Hentai"
+        ],
+        "startDate": {
+          "year": 2020,
+          "month": 1,
+          "day": 31
+        },
+        "description": "In a world where humans and demi-humans live together and both populations are declining, humans deemed \"supporters\" assist various races once they reach an age of maturity. With matchmaking automated and pairings a mystery, a teacher is surprised when his match is not only an elf princess, but also his own student!<br>\n<br>\n(Source: Fakku!)",
+        "siteUrl": "https://anilist.co/anime/112936"
+      },
+      {
+        "id": 209562,
+        "idMal": 63764,
+        "title": {
+          "romaji": "Vertex Force",
+          "english": "VERTEX FORCE",
+          "native": "バーテックスフォース"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 55,
+        "genres": [
+          "Action",
+          "Mecha"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 3
+        },
+        "description": "Akira lives a peaceful life with his older sister Haruka and his mother, who runs a cafe. The family however harbors a secret — Haruka has inherited a power from her father called \"Engine,\" and she hides that power from others. Akira on the other hand has not inherited his father's power, and he has an inferiority complex about it. Amidst this, strange events start happening around the world.\n<br><br>\n(Source: Anime News Network)",
+        "siteUrl": "https://anilist.co/anime/209562"
+      },
+      {
+        "id": 165159,
+        "idMal": 56566,
+        "title": {
+          "romaji": "BEYBLADE X",
+          "english": "BEYBLADE X",
+          "native": "BEYBLADE X"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 65,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Sports"
+        ],
+        "startDate": {
+          "year": 2023,
+          "month": 10,
+          "day": 6
+        },
+        "description": "Bird Kazami, aiming to become a pro Blader, meets former champion Ekusu Kurosu, also known as 'Kamen X', and forms a team so that they can aim for the \"top\" of the X Tower. But what awaits them is a spectacular battle that no one has ever seen before. The yet unseen 'X'. The super accelerated (Xtreme) Beyblade runs through a new era!\n<br><br>\n(Source: Official website)",
+        "siteUrl": "https://anilist.co/anime/165159"
+      },
+      {
+        "id": 134469,
+        "idMal": 49944,
+        "title": {
+          "romaji": "Shishunki no Obenkyou",
+          "english": "Sex Studies",
+          "native": "思春期のお勉強"
+        },
+        "format": "OVA",
+        "status": "RELEASING",
+        "episodes": 6,
+        "averageScore": 73,
+        "genres": [
+          "Hentai"
+        ],
+        "startDate": {
+          "year": 2021,
+          "month": 12,
+          "day": 17
+        },
+        "description": "Puberty is a time when many become interested in the opposite sex for the first time, but Kasuga is hit more than most. She becomes so obsessed with thoughts of penises and balls that her grades are affected. Thus, when her childhood friend, Kobayashi, bets her that he will have a higher score on the next test, with the winner being able to request anything from the other, she sees her opportunity to witness male genitalia in the real world.",
+        "siteUrl": "https://anilist.co/anime/134469"
+      },
+      {
+        "id": 213658,
+        "idMal": 64505,
+        "title": {
+          "romaji": "Diamond no Ace act II: Second Season Part 2",
+          "english": "Ace of the Diamond act II -Second Season-",
+          "native": "ダイヤのA actⅡ -Second Season- 第2クール"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 81,
+        "genres": [
+          "Sports"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 11
+        },
+        "description": "The Seido baseball club has been invited to the spring invitational at the hallowed Koshien Stadium. Sawamura will finally stand on the mound! Standing between Seido and the national title are the winners of last year's summer tournament Komadai Fujimaki and their unstoppable ace Masamune Hongo. Can Seido triumph over Komadai? It's the start of another heated battle in youth baseball!\n<br><br>\n(Source: Crunchyroll)",
+        "siteUrl": "https://anilist.co/anime/213658"
+      },
+      {
+        "id": 199594,
+        "idMal": 62615,
+        "title": {
+          "romaji": "Tetsuryou! meet with Tetsudou Musume",
+          "english": "TETSURYO! Meet With Tetsudou Musume",
+          "native": "てつりょー！meet with 鉄道むすめ"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 12,
+        "averageScore": 60,
+        "genres": [
+          "Slice of Life"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 9
+        },
+        "description": "Misaki has often felt the urge to break free from everyday life and set out on a journey somewhere far away. Even though she doesn’t yet know what she wants to become, she longs to find something she can truly be passionate about.<br><br>\nAt the start of a new chapter on a lively campus, she meets the members of the Railway Travel Research Club—known as the “Tetsuryo Club.” As her world unfolds along the railway lines, Misaki’s heart begins to race with excitement!<br><br>\nAs TETSUDOU MUSUME celebrates its 20th anniversary, the Tetsuryo Club sets off on a journey through the world where the Railway Girls work, in search of moments of wonder.\n<br><br>\n(Source: Pony Canyon Anime)",
+        "siteUrl": "https://anilist.co/anime/199594"
+      },
+      {
+        "id": 113947,
+        "idMal": 40855,
+        "title": {
+          "romaji": "Hajimete no Hitozuma",
+          "english": null,
+          "native": "初めてのヒトヅマ"
+        },
+        "format": "OVA",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 67,
+        "genres": [
+          "Hentai"
+        ],
+        "startDate": {
+          "year": 2020,
+          "month": 5,
+          "day": 22
+        },
+        "description": "<b>Episode 1 & 2</b> - <i>Ore ga Mita Koto no Nai Kanojo</i><br>\nA couple in love, thinking about marriage, have a tough decision ahead of them. They might have to move in with Tomoya's father. However that isn't even the start of the problem, upon showing up at his father's house, Kanako realizes that not only does she know his father... but she has slept with him... multiple times.<br>\n<br>\n<b>Episode 3</b> - <i>Delivery Sex</i><br>\nAll she wanted was for her son to help her move... but apparently he had \"club activities\". So he enlisted the help of one of his seniors who works for a moving company. Unfortunately however, she doesn't have any money... so the only way to pay...<br>\n<br>\n<b>Episode 4</b> - <i>JK Bitch no Renai Soudan</i><br>\nThe biggest slut of the class just had to show up when I was trying to get my thoughts together, and while I was dealing with such embarrassing stuff as well!<br>\n<br>\n<b>Episode 5</b> - <i>JK Mama no Shikentaisaku</i><br>\nKawai is likely to fail her final exams, so at Fujimaki's suggestion, she invites him over to her house to help her study. However, Kawai prefers to spend more time on sex activities than studying. Ayako, Kawai's mother, wants her daughter to study hard so she proposed Fujimaki to have his time for sex with her instead.<br>\n<br>\n<b>Episode 6</b> - <i>Oyako no Omoi</i><br>\nHer son comes home after being bullied, but she had to hear this from one of his classmates... what can she possibly do?<br>\n<br>\n<b>Episode 7</b> - <I>Yukino-sensei no Seikyouiku</I><br>\n<br>\n<b>Episode 8</b><br>\n<br>\n<i>Note: Episodes 7 and 8 are in production.</i>",
+        "siteUrl": "https://anilist.co/anime/113947"
+      },
+      {
+        "id": 188034,
+        "idMal": 61227,
+        "title": {
+          "romaji": "Girls und Panzer: Motto Love Love Sakusen desu!",
+          "english": null,
+          "native": "ガールズ＆パンツァー もっとらぶらぶ作戦です！"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 12,
+        "averageScore": 75,
+        "genres": [
+          "Comedy"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 8
+        },
+        "description": "A deep dive into the untold daily lives and the inter-school interactions of the Ooarai Girls' team and the other students (along with the colorful characters that surround them) who are wholeheartedly dedicated to the way of the tank!<br><br>\n\n(Source: Official Website, translated)<br><br>\n\n<i>Note: The series had a four-part theatrical pre-screening in Japan starting in December 2025. Regular TV broadcast began in October 2026.<br><br>\n• Part 1 releasing theatrically on December 26, 2025.<br>\n• Part 2 releasing theatrically on January 30, 2026.<br>\n• Part 3 releasing theatrically on March 6, 2026.<br>\n• Part 4 releasing theatrically on April 10, 2026.</i>",
+        "siteUrl": "https://anilist.co/anime/188034"
+      },
+      {
+        "id": 199426,
+        "idMal": 62590,
+        "title": {
+          "romaji": "Hotel Inhumans 2nd Season",
+          "english": "HOTEL INHUMANS Season 2",
+          "native": "ホテル・インヒューマンズ 第2期"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 13,
+        "averageScore": 61,
+        "genres": [
+          "Action",
+          "Drama"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 4
+        },
+        "description": "The second season of <i>Hotel Inhumans</i>.",
+        "siteUrl": "https://anilist.co/anime/199426"
+      },
+      {
+        "id": 216895,
+        "idMal": 65009,
+        "title": {
+          "romaji": "Aoki Denshou: Welsh & Shedar",
+          "english": "Welsh & Shedar",
+          "native": "蒼き伝承 ウェルシュ&シェーダー"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 12,
+        "averageScore": 57,
+        "genres": [
+          "Adventure",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 2
+        },
+        "description": "The story of Aoki Denshou Welsh & Shedar follows Welsh, a teenage boy from the country who loves to cook, and Shedar, a young prince who is destined to become king one day. When the two young men with very different lives are thrown together by a chance encounter, the wheels of fate begin to turn, and soon they must work together to bring about a peaceful future by stopping a cruel despot from conquering the world.<br><br>\n(Source: Crunchyroll)",
+        "siteUrl": "https://anilist.co/anime/216895"
+      },
+      {
+        "id": 179823,
+        "idMal": 59407,
+        "title": {
+          "romaji": "Iribitari Gal ni Manko Tsukawasete Morau Hanashi Animation",
+          "english": null,
+          "native": "入り浸りギャルにま〇こ使わせて貰う話 Animation"
+        },
+        "format": "ONA",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 71,
+        "genres": [
+          "Hentai"
+        ],
+        "startDate": {
+          "year": 2024,
+          "month": 10,
+          "day": 4
+        },
+        "description": "Hikari Kuroda, a classmate who often comes over to read manga to my house, the house of an inconspicuous \"otaku\" in class. The reason why Kuroda, who I thought I would never have anything to do with, started hanging out at an otaku's house three months ago was because she asked me if I had all the volumes of a very popular manga, and when I answered that I did... <i>\"I'm bored today, so I'll go read it.\"</i> I don't find it annoying at all that she's started hanging out at my house. Because... She lets me use her pussy instead.<br>\n<br>\n(Source: Fanza, translated and edited)",
+        "siteUrl": "https://anilist.co/anime/179823"
+      },
+      {
+        "id": 199353,
+        "idMal": 60597,
+        "title": {
+          "romaji": "Dawang Raoming 3",
+          "english": null,
+          "native": "大王饶命 第三季"
+        },
+        "format": "ONA",
+        "status": "RELEASING",
+        "episodes": 12,
+        "averageScore": 72,
+        "genres": [
+          "Action",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 3
+        },
+        "description": "The third season of <i>Dawang Raoming</i>.",
+        "siteUrl": "https://anilist.co/anime/199353"
+      },
+      {
+        "id": 154887,
+        "idMal": 53204,
+        "title": {
+          "romaji": "Isekai Kita node Sukebe Skill de Zenryoku Ouka Shiyou to Omou THE ANIMATION",
+          "english": "try all my might to enjoy it with my Erotic Skills in a DIFFERENT WORLD",
+          "native": "異世界来たのでスケベスキルで全力謳歌しようと思う THE ANIMATION"
+        },
+        "format": "OVA",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 69,
+        "genres": [
+          "Comedy",
+          "Fantasy",
+          "Hentai"
+        ],
+        "startDate": {
+          "year": 2022,
+          "month": 12,
+          "day": 27
+        },
+        "description": "...Warrior... wake up!<br>\n<br>\nIf you reincarnate into this other world, you can do whatever you want!<br>\nYou can have them all... the goddess, the saint, the elf, the succubus, and more...",
+        "siteUrl": "https://anilist.co/anime/154887"
+      },
+      {
+        "id": 185646,
+        "idMal": 60534,
+        "title": {
+          "romaji": "Koupen-chan",
+          "english": null,
+          "native": "コウペンちゃん"
+        },
+        "format": "TV_SHORT",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 70,
+        "genres": [
+          "Slice of Life"
+        ],
+        "startDate": {
+          "year": 2025,
+          "month": 4,
+          "day": 6
+        },
+        "description": "The story of the series follows the everyday adventures of Koupen-chan and his friends as they enjoy the little things in life.<br><br>\n(Source: Crunchyroll News, edited)\n",
+        "siteUrl": "https://anilist.co/anime/185646"
+      },
+      {
+        "id": 213068,
+        "idMal": 64344,
+        "title": {
+          "romaji": "Juuоu Mujin Dandivine",
+          "english": "Dandivine",
+          "native": "獣王武神ダンデヴァイン"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 51,
+        "genres": [
+          "Action",
+          "Mecha"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 8
+        },
+        "description": "The story takes place 20 years after the robot Dandivine defeated the mysterious Aposdoll. The world is now in peace. However, toy manufacturer Kasuga, who relied on its toys of merchandise of Dandivine, has fallen into decline. Thus, Kasuga's president Genjuro Shijima prayed for Dandivine's revival, and the Aposdoll suddenly returned. High school student Gekiha Shijima gets an invitation from his uncle Yusaku Kuroiwa, the former main pilot of Dandivine, to pilot the giant robot himself.\n<br><br>\n(Source: Anime News Network)",
+        "siteUrl": "https://anilist.co/anime/213068"
+      },
+      {
+        "id": 186151,
+        "idMal": 60651,
+        "title": {
+          "romaji": "Yu-Gi-Oh! CARD GAME: THE CHRONICLES",
+          "english": "Yu-Gi-Oh! CARD GAME: THE CHRONICLES",
+          "native": "Yu-Gi-Oh! CARD GAME: THE CHRONICLES"
+        },
+        "format": "ONA",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 60,
+        "genres": [
+          "Action",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2025,
+          "month": 4,
+          "day": 21
+        },
+        "description": "Yu-Gi-Oh! CARD GAME THE CHRONICLES is a monthly short-anime series showcasing Official Card Game-original card themes. It is an expansion of the demo reel of the same name released the previous year.\n<br><br>\n<b>Episodes and Themes</b>\n<ul>\n<li>01-02: Sky Striker Ace</li>\n<li>03-08: The Fallen & The Virtuous</li>\n<li>09-12: Spirit Charmers</li>\n<li>13-16: Magistus</li>\n<li>17-21: Seeker of the Sinful Spoils</li>\n</ul>",
+        "siteUrl": "https://anilist.co/anime/186151"
+      },
+      {
+        "id": 179876,
+        "idMal": 59415,
+        "title": {
+          "romaji": "DARK MACHINE: The Animation",
+          "english": "DARK MACHINE THE ANIMATION",
+          "native": "DARK MACHINE -The Animation-"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": 11,
+        "averageScore": 53,
+        "genres": [
+          "Mecha",
+          "Sci-Fi"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 14
+        },
+        "description": "Following his grandfather’s will to “seek out the Senki,” the protagonist Kairi visits Golden Valley, a special Dark Machine economic zone. There, he meets a mysterious girl named Rudra. Dragged into becoming a Dark Machine player by Rudra, Kairi’s talent gradually blossoms over the course of many intense battles.\n<br><br>\n(Source: Fuji Creative)\n<br><br>\n<i>Note: Part of the \"DARK MACHINE\" Web3 cross-media project where the story of the Game and its anime adaptation intertwine.</i>",
+        "siteUrl": "https://anilist.co/anime/179876"
+      },
+      {
+        "id": 137683,
+        "idMal": 51836,
+        "title": {
+          "romaji": "Douluo Dalu 2: Jueshi Tangmen",
+          "english": "Soul Land 2: The Peerless Tang Clan",
+          "native": "斗罗大陆2绝世唐门"
+        },
+        "format": "ONA",
+        "status": "RELEASING",
+        "episodes": 182,
+        "averageScore": 77,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy",
+          "Romance"
+        ],
+        "startDate": {
+          "year": 2023,
+          "month": 6,
+          "day": 24
+        },
+        "description": "The Tang Sect in a turbulent world. There is nothing but martial spirit here. Ten thousand years after the founding of the Tang Sect, it is in relative decline. An extremely talented man was born. Can the new Shrek Seven Monsters revive the Tang Sect and bring it back to glory? A soul beast of over one million years old; Electrolux who can pick stars; The new soul utensil system that led to the decline of the Tang Sect... A lot of secrets are to be revealed. Can the secret weapons of the Tang Sect be sharp again? Can the Tang Sect regain its former glory?\n</br></br>\n(Source: WeTV)",
+        "siteUrl": "https://anilist.co/anime/137683"
+      },
+      {
+        "id": 215835,
+        "idMal": 64867,
+        "title": {
+          "romaji": "Umayuru: Full Gate!",
+          "english": null,
+          "native": "うまゆるふるげ〜と!"
+        },
+        "format": "ONA",
+        "status": "RELEASING",
+        "episodes": 26,
+        "averageScore": 70,
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 9,
+          "day": 27
+        },
+        "description": "\"Umayuru\" is a short anime series featuring pint-sized Uma Musume! This time, it’s a \"Full-Gate\" three-minute race where *all* the Uma Musume take to the track! A super-sized, laid-back gathering with everyone!",
+        "siteUrl": "https://anilist.co/anime/215835"
+      },
+      {
+        "id": 186837,
+        "idMal": 60988,
+        "title": {
+          "romaji": "Tian Guan Ci Fu Duanpian",
+          "english": null,
+          "native": "天官賜福 短片"
+        },
+        "format": "ONA",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 83,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Drama",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2025,
+          "month": 2,
+          "day": 12
+        },
+        "description": "A series of short episodes.",
+        "siteUrl": "https://anilist.co/anime/186837"
+      },
+      {
+        "id": 144779,
+        "idMal": 50855,
+        "title": {
+          "romaji": "Yamato yo Towa ni: REBEL3199",
+          "english": "Star Blazers: Space Battleship Yamato 3199",
+          "native": "ヤマトよ永遠に REBEL3199"
+        },
+        "format": "OVA",
+        "status": "RELEASING",
+        "episodes": 26,
+        "averageScore": 64,
+        "genres": [
+          "Action",
+          "Sci-Fi"
+        ],
+        "startDate": {
+          "year": 2024,
+          "month": 7,
+          "day": 19
+        },
+        "description": "A new Space Battleship Yamato project which is a sequel to the <i>Uchuu Senkan Yamato 2205: Aratanaru Tabidachi</i> films.",
+        "siteUrl": "https://anilist.co/anime/144779"
+      },
+      {
+        "id": 119080,
+        "idMal": 42163,
+        "title": {
+          "romaji": "Arknights Anime PVs",
+          "english": "Arknights Animation PVs",
+          "native": "アークナイツ アニメPVs"
+        },
+        "format": "SPECIAL",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 72,
+        "genres": [
+          "Action",
+          "Fantasy",
+          "Sci-Fi"
+        ],
+        "startDate": {
+          "year": 2020,
+          "month": 1,
+          "day": 7
+        },
+        "description": "Assorted commercials for the mobile game Arknights. These short animations aired on TV and were posted to Arknights YouTube channel, while additionally shared via Twitter, advertising the game and associated events after its Japan launch. \n<br><br>\nThe list of the commercials are as follows (note that CMs without animation are not present and, for the ones with long and short versions, the longer version is taken into consideration)\n<br><br>\n1) <b>Official Animation Trailer</b> (アニメPV) [7 January 2020] <br>\n2) <b>Grani and the Knights’ Treasure</b> (騎兵と狩人) [30 January 2020] <br>\n3) <b>EP05 Necessary Solutions</b> (第五章「快刀乱麻」) [5 March 2020]  <br>\n4) <b>Operational Intelligence</b> (戦地の逸話) [25 March 2020] <br>\n5) <b>Heart of Surging Flame</b> (青く燃ゆる心) [21 April 2020] <br>\n6) <b>Code of Brawl</b> (喧騒の掟) [25 May 2020]  <br>\n7) <b>Partial Necrosis</b> (第六章「局部壊死」) [22 June 2020]  <br>\n8) <b>Ancient Forge</b> (洪炉示歳（エンシェントフォージ）) [22 July 2020]  <br>\n9) <b>Stories of Afternoon</b> (午後の逸話) [25 August 2020]  <br>\n10) <b>Children of Ursus</b> (ウルサスの子供たち) [25 September 2020] <br>\n11) <b>Twilight of Wolumonde</b> (ウォルモンドの薄暮) [22 October 2020] <br>\n12) <b>Darknights Memoir</b> (闇夜に生きる) [8 December 2020] <br>\n13) <b>The Birth of Tragedy</b> (第七章「苦難揺籃」) [24 December 2020] <br>\n14) <b>Heart of Surging Flame - Rerun</b> (復刻「青く燃ゆる心」) [18 January 2021] <br>\n15) <b>The Great Chief Returns</b> (帰還！密林の長) [19 February 2021] <br>\n16) <b>Rewinding Breeze</b> (在りし日の風を求めて) [22 March 2021] <br>\n17) <b>Maria Nearl</b> (マリア・ニアール) [5 April 2021] <br>\n18) <b>Roaring Flare</b> (第八章「怒号光明」) [21 April 2021] <br>\n19) <b>Mansfield Break</b> (孤島激震) [18 June 2021] <br>\n20) <b>Beyond Here</b> (彼方を望む) [2 July 2021]<br>\n21) <b>Who Is Real</b> (画中人) [22 July 2021]<br>\n22) <b>Operation Originium Dust</b> (オペレーション オリジニウムダスト) [13 August 2021] <br>\n23) <b>A Walk in The Dust</b> (遺塵の道を) [28 September 2021] <br>\n24) <b>Under Tides</b> (潮汐の下) [15 October 2021] <br>\n25) <b>Preluding Lights</b> (灯火序曲) [6 December 2021] <br>\n26) <b>Dossoles Holiday</b> (ドッソレスホリデー) [9 January 2022]<br>\n27) <b>Stormwatch</b> (第九章「暴風眺望」) [15 March 2022] <br>\n28) <b>Pinus Sylvestris</b> (赤松林) [11 April 2022] <br>\n29) <b>Near Light</b> (ニアーライト) [21 April 2022] <br>\n30) <b>Break the Ice</b> (風雪一過) [27 June 2022] <br>\n31) <b>Invitation to Wine</b> (将進酒) [23 July 2022] <br>\n32) <b>A Light Spark in Darkness</b> (闇散らす火花) [16 August 2022] <br>\n33) <b>Guide Ahead</b> (吾れ先導者たらん) [13 September 2022] <br>\n34) <b>Shatterpoint</b> (第十章「光冠残蝕」) [17 October 2022] <br>\n35) <b>Stultifera Navis</b> (狂人号) [21 October 2022] <br>\n36) <b>Lingering Echoes</b> (塵影に交わる残響) [23 December 2022] <br>\n37) <b>Ideal City: Endless Carnival</b> (理想都市-エンドレスカーニバル-) [7 January 2023] <br>\n38) <b>Dorothy's Vision</b> (翠玉の夢) [10 March 2023] <br>\n39) <b>An Obscure Wanderer</b> (夕景に影ありて) [27 March 2023] <br>\n40) <b>Return to Mist</b> (第十一章「淬火煙塵」) [24 April 2023] <br>\n41) <b>IL Siracusano</b> (シラクザーノ) [15 May 2023] <br>\n42) <b>What The Firelight Casts</b> (この炎が照らす先) [10 June 2023] <br>\n43) <b>Where Vernal Winds Will Never Blow</b> (登臨意) [22 July 2023] <br>\n44) <b>A Death in Chunfen</b> (春分) [18 August 2023] <br>\n45) <b>All Quiet under the Thunder</b> (第十二章「驚靂蕭然」) [20 October 2023] <br>\n46) <b>Lone Trail</b> (孤星) [4 November 2023] <br>\n47) <b>Hortus de Escapismo</b> (空想の花庭) [18 December 2023] <br>\n48) <b>KFCコラボ</b> [13 January 2024] <br>\n49) <b>So Long, Adele: Home Away From Home</b> (火山と雲と夢色の旅路) [13 January 2024] <br>\n50) <b>The Black Forest Wills A Dream</b> (樹影にて眠る) [23 February 2024] <br>\n51) <b>Come Catastrophes or Wakes of Vultures</b> (ダーティマネー) [15 March 2024] <br>\n52) <b>The Whirlpool that is Passion</b> (第十三章「悪兆渦流」) [12 April 2024] <br>\n53) <b>Zwillingstürme im Herbst</b> (ツヴィリングトゥルムの黄金) [23 April 2024] <br>\n54) <b>The Rides to Lake Silberneherze</b> (銀心湖鉄道) [18 June 2024] <br>\n55) <b>To the Grinning Valley</b> (ニヤニヤ谷へ) [5 July 2024] <br>\n56) <b>Here A People Sows</b> (懐黍離) [27 July 2024] <br>\n57) <b>Operation Lucent Arrowhead</b> (オペレーション ルーセントアローヘッド) [2 September 2024]<br>\n58) <b>Babel</b> (バベル) [8 October 2024]<br>\n59) <b>Absolved Will Be the Seekers</b> (第十四章「慈悲光塔」) [26 October 2024]<br>\n60) <b>Path of Life</b> (生存航路) [29 November 2024]<br>\n61) <b>Adventure That Cannot Wait for the Sun</b> (太陽すらも追い越して) [12 January 2025]<br>\n62) <b>A Kazdelian Rescue</b> (溶炉『還魂』 譚) [4 February 2025]<br>\n63) <b>Ending a Grand Overture</b> (落日の向こうへ) [4 April 2025]<br>\n64) <b>I Portatori dei Velluti</b> (幕開く者たち) [19 April 2025]<br>\n65) <b>Exodus from the Pale Sea</b> (白き海の彼方へ) [30 May 2025]<br>\n66) <b>Such is the Joy of Our Reunion</b> (相見歓) [9 July 2025]<br>\n67) <b>See You Soon</b> (また明日) [4 August 2025]<br>\n68) <b>When Elegies Are Ashes</b> (挽歌が灰に還る時) [25 August 2025]<br>\n69) <b>Dissociative Recombination</b> (第十五章「解離結合」) [12 September 2025] <br>\n70) <b>The Masses' Travels</b> (命ある者の旅) [7 October 2025] <br>\n71) <b>Act or Die</b> (緋染めのビロード) [10 November 2025] <br>\n72) <b>Fantasy in the Mirage</b> (鏡中集) [9 December 2025] <br>\n73) <b>Ato</b> (墟) [10 January 2026] <br>\n74) <b>Abnormal Spectrum</b> (第十六章「背理分光」) [17 March 2026] <br>\n75) <b>Retracing Our Steps 1101</b> (聖山降臨1101) [8 April 2026] <br>\n76) <b>Unrealized Realities</b> (約束されざる地) [15 May 2026] <br>\n77) <b>Medjehtiqedti Bound</b> (テヌス復讐記) [19 June 2026] <br>\n78) <b>First of A Thousand Autumns</b> (辞歳行) [9 July 2026] <br>\n79) <b>Crossing</b> (十字路) [10 August 2026] <br>\n80) <b>People, A People</b> (人々、我々) [12 September 2026] <br>\n81) <b>Critical Phase Transition</b> (第十七章「相変臨界」) [7 October 2026] <br>",
+        "siteUrl": "https://anilist.co/anime/119080"
+      },
+      {
+        "id": 2406,
+        "idMal": 2406,
+        "title": {
+          "romaji": "Sazae-san",
+          "english": null,
+          "native": "サザエさん"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 56,
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "startDate": {
+          "year": 1969,
+          "month": 10,
+          "day": 5
+        },
+        "description": "The main character is a mother named Sazae-san. She lives in a house with her husband, her kid, her siblings and her parents. The show is the ultimate family program and tends to follow traditional themes. Think of this show as the Japanese equivalent to \"The Partridge Family\" and you'll get a good feel for this show's atmosphere. Don't expect to see things like violence, swearing, kung-fu action or magical girls. The plots are more like \"Today, Sazae-san goes to the new mall and gets lost\". Such \"boring\" plotlines and the simplistic art are often a turn-off to non-Japanese audiences, but most Japanese find the show incredibly good. As a result, it continues to be one of the top ratings grabbers on TV and is one of the few anime that is considered \"acceptable\" by adults.",
+        "siteUrl": "https://anilist.co/anime/2406"
+      },
+      {
+        "id": 212144,
+        "idMal": 64180,
+        "title": {
+          "romaji": "Kizu darake Seijo yori Houfuku wo Komete Season2",
+          "english": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
+          "native": "傷だらけ聖女より報復をこめて Season2"
+        },
+        "format": "TV_SHORT",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 60,
+        "genres": [
+          "Fantasy",
+          "Romance"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 2
+        },
+        "description": "The second season of <i>Kizu darake Seijo yori Houfuku wo Komete</i>.",
+        "siteUrl": "https://anilist.co/anime/212144"
+      },
+      {
+        "id": 138416,
+        "idMal": 48824,
+        "title": {
+          "romaji": "Blue Archive Anime PVs",
+          "english": null,
+          "native": "ブルーアーカイブ アニメPVs"
+        },
+        "format": "SPECIAL",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 70,
+        "genres": [
+          "Action",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2021,
+          "month": 1,
+          "day": 25
+        },
+        "description": "Animated promotional videos for the smartphone game Blue Archive.\n<br><br>\n1) アニメPV フルVer. (25 January 2021)<br>\n2) 便利屋68 (11 May 2021)<br>\n3) トリニティの夏、ゲヘナの夏。 (24 July 2021)<br>\n4) 新春狂想曲第68番 (24 December 2021)<br>\n5) 1st Anniversary Animation PV (25 November 2022)<br>\n6) 白亜の予告状～虚飾の館と美学の在り処～ (22 April 2023)<br>\n7) 夏の特殊作戦！ RABBIT小隊と消えたエビの謎 (17 June 2023)<br>\n8) 簡体字中国語版 リリースPV (3 August 2023)<br>\n9) 陽ひらく彼女たちの小夜曲 (21 January 2024)<br>\n10) 簡体字中国語版 ハーフアニバーサリーPV (3 February 2024)<br>\n11) Say-Bing! (23 June 2024)<br>\n12) Sheside outside (21 July 2024)<br>\n13) Serenade Promenade (20 October 2024)<br>\n14) ハイランダー鉄道爆走事件 ～そして列車はなくなった～ (20 April 2025)<br>\n15) ブルーアーカイブ「6th PV」(20 April 2025)<br>\n16) 百ヨリ出ズル一輪ノ 〜いざ尋常に、水上勝負〜 (21 June 2025)<br>\n17) 夏空のやくそく (19 July 2025)<br>\n18) 魔法少女ヘヴィキャリバー～エラの野望と正義の資格～ (18 October 2025)<br>\n19) Summer Sky's Promise (30 November 2025)<br>\n20) 5周年アニメPV (17 January 2026)<br>\n21) ブルーアーカイブ「7th PV」 (19 April 2026)<br>\n22) Ex.「ロア追跡」編 第1章「正午の陽炎」(19 April 2026)<br>\n23) 嵐過天晴 (20 June 2026) <br>\n24) 出航！万魔船　マコト議長の華麗なる避暑 (26 July 2026) <br>",
+        "siteUrl": "https://anilist.co/anime/138416"
+      },
+      {
+        "id": 1199,
+        "idMal": 1199,
+        "title": {
+          "romaji": "Nintama Rantarou",
+          "english": null,
+          "native": "忍たま乱太郎"
+        },
+        "format": "TV",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 65,
+        "genres": [
+          "Comedy"
+        ],
+        "startDate": {
+          "year": 1993,
+          "month": 4,
+          "day": 10
+        },
+        "description": "Rantarou, Shinbei and Kirimaru are ninja apprentices in the Ninja Gakuen, where first grade ones are called \"Nintamas\" (contraction of the words ninja+tama (egg). They must learn everything a ninja must know, but as for our heroes, money, food or playing are more interesting. The series show the everyday adventures of our heroes, segmentated in a cartoon fashion, like 2 small episodes in a 30-min show. The cast also includes the teachers (Doi-sensei and crossdressing Yamada-sensei), nintama kunoichis, evil guys (Dokutake ninjas) and even family members of all the cast...\n<br><br>\n(Source: Anime News Network)",
+        "siteUrl": "https://anilist.co/anime/1199"
+      },
+      {
+        "id": 196750,
+        "idMal": 62328,
+        "title": {
+          "romaji": "Sister Breeder",
+          "english": null,
+          "native": "シスターブリーダー"
+        },
+        "format": "OVA",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 72,
+        "genres": [
+          "Hentai"
+        ],
+        "startDate": {
+          "year": 2025,
+          "month": 9,
+          "day": 26
+        },
+        "description": "<b>Episode 1 - 3</b> - <i>Sister Breeder</i><br>\nShouta is very affectionate towards his sisters Rena and Aina, they grew up as close siblings. Day by day, he becomes more affectionate towards Aina... and eventually he even sneaks into her room at night!? Rena tries to stop Shouta, but ends up receiving his affection in Aina's place. Due to her hidden feelings for Shouta and the pleasure of experiencing things for the first time, the once innocent Rena is steadily being trained by Shouta...!?\n<br><br>\n<b>Episode 4</b> - <i>Akuma de Kanojo wa Boku no Tenshi</i><br>\nThis is a forbidden love. Timid teacher Makoto tries to suppress his feelings for his student Mano. But one day, Makoto finds out Mano's secret, and with an angelic smile, she starts making devilish demands! Mano seduces him with various types of play. However, in order to melt away Makoto's hesitation, she provokes him into serving her...!? A pure love story of a devilish angel!\n<br><br>\n<b>Episode 5</b> - <i>Zettai! Zettai!! Ojousama♡</i><br>\nKaede, a beautiful young lady with excellent grades, has absolutely no knowledge of sex. Having been raised to stay away from sexual activity until marriage, she reacts by… begging Akito—who’s rumored to be quite the pervert—to teach her about sex! After voraciously absorbing Akito’s eccentric knowledge of video games and anime, the young lady becomes completely hooked on lewd acts, and her sexual demands keep escalating…!?\n<br><br>\n<b>Episode 6</b> - <i>3M Kanojo</i><br>\nKaren, the object of admiration for the judo club members, had always been uncomfortable around Tooru—the only man who had ever defeated her. Ever since that loss, just catching a whiff of Tooru’s scent sent a wave of pleasure coursing through her entire body. One day, unable to hold back any longer, Karen tried to sneak a sniff of Tooru’s clothes in his locker—only to be caught by him. Seeing her like that, Tooru, too, lost his mind…!?\n<br><br>\n(Source: Lune-soft, translated and edited)",
+        "siteUrl": "https://anilist.co/anime/196750"
+      },
+      {
+        "id": 161680,
+        "idMal": 55003,
+        "title": {
+          "romaji": "1LDK+JK Ikinari Doukyo? Micchaku!? Hatsu Ecchi!!?",
+          "english": null,
+          "native": "1LDK＋J系 いきなり同居？密着！？初エッチ！！？"
+        },
+        "format": "OVA",
+        "status": "RELEASING",
+        "episodes": null,
+        "averageScore": 67,
+        "genres": [
+          "Hentai",
+          "Romance"
+        ],
+        "startDate": {
+          "year": 2023,
+          "month": 7,
+          "day": 7
+        },
+        "description": "Misaki Akane, a high school girl who live by herself because her parents are too busy with their job, rented a room just to find there's a mistake on the contract and force her to live with Hazama Ken, a salaryman, until another room is vacant.<br>\n<br>\nUnbeknownst to them, the mistake is a start of such an unexpected romance in their lives...",
+        "siteUrl": "https://anilist.co/anime/161680"
+      },
+      {
+        "id": 137671,
+        "idMal": 51289,
+        "title": {
+          "romaji": "Zhe Tian",
+          "english": "Shrouding the Heavens",
+          "native": "遮天"
+        },
+        "format": "ONA",
+        "status": "RELEASING",
+        "episodes": 208,
+        "averageScore": 74,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Sci-Fi"
+        ],
+        "startDate": {
+          "year": 2023,
+          "month": 5,
+          "day": 3
+        },
+        "description": "The story took the nine dragons and the coffin as an introduction and brought out a huge world of primeval ages. Climbing the sky road, and singing songs, to see how Ye Fan shrouding the heavens.\n<br><br>\n(Source: Webnovel)",
+        "siteUrl": "https://anilist.co/anime/137671"
+      },
+      {
+        "id": 211220,
+        "idMal": 63987,
+        "title": {
+          "romaji": "Li Xiongmao",
+          "english": "Raised by Demons: Panda Li",
+          "native": "李熊猫"
+        },
+        "format": "ONA",
+        "status": "RELEASING",
+        "episodes": 18,
+        "averageScore": 64,
+        "genres": [
+          "Adventure"
+        ],
+        "startDate": {
+          "year": 2026,
+          "month": 7,
+          "day": 29
+        },
+        "description": "Adapted from a novel by Wen Zhou, this story follows Li Xiongmao, a human boy raised by demons who is sent by his master to leave Black-White Mountain and kill the three enemies responsible for the demons’ downfall. As he searches for the truth, he gradually unravels the mysteries behind the conflict between humans and demons, the secrets of the dynasty, and his own destiny.\n<br><br>\n(Source: iQIYI, translated)",
+        "siteUrl": "https://anilist.co/anime/211220"
+      }
+    ]
+  }
+}

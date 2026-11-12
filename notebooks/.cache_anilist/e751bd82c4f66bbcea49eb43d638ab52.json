@@ -1,0 +1,123 @@
+{
+  "Page": {
+    "pageInfo": {
+      "total": 5000,
+      "hasNextPage": true
+    },
+    "media": [
+      {
+        "id": 198966,
+        "idMal": 62516,
+        "title": {
+          "romaji": "Dandadan 3rd Season",
+          "english": null
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Fantasy",
+          "Sci-Fi",
+          "Supernatural"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": null,
+          "day": null
+        }
+      },
+      {
+        "id": 181641,
+        "idMal": 59873,
+        "title": {
+          "romaji": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san Season 2",
+          "english": null
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Comedy",
+          "Romance",
+          "Slice of Life"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": null,
+          "day": null
+        }
+      },
+      {
+        "id": 171952,
+        "idMal": 57584,
+        "title": {
+          "romaji": "Kage no Jitsuryokusha ni Naritakute!: Zankyou-hen",
+          "english": null
+        },
+        "format": "MOVIE",
+        "status": "NOT_YET_RELEASED",
+        "episodes": 1,
+        "averageScore": null,
+        "genres": [
+          "Action",
+          "Comedy",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": null,
+          "day": null
+        }
+      },
+      {
+        "id": 209939,
+        "idMal": 63816,
+        "title": {
+          "romaji": "Sousou no Frieren 3rd Season",
+          "english": null
+        },
+        "format": "TV",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Adventure",
+          "Drama",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 10,
+          "day": null
+        }
+      },
+      {
+        "id": 178031,
+        "idMal": 59068,
+        "title": {
+          "romaji": "Dungeon Meshi 2nd Season",
+          "english": "Delicious in Dungeon Season 2"
+        },
+        "format": "ONA",
+        "status": "NOT_YET_RELEASED",
+        "episodes": null,
+        "averageScore": null,
+        "genres": [
+          "Adventure",
+          "Comedy",
+          "Fantasy"
+        ],
+        "startDate": {
+          "year": 2027,
+          "month": 10,
+          "day": null
+        }
+      }
+    ]
+  }
+}

@@ -23,6 +23,10 @@ data/raw/*.zip
 data/raw/*.tar.gz
 data/processed/*.csv
 
+# API response caches
+data/cache/
+notebooks/.cache_anilist/
+
 # System & IDE files
 .DS_Store
 Thumbs.db

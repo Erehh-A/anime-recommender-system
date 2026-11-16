@@ -229,6 +229,16 @@ _MEDIA_FIELDS = """
         month
         day
     }
+    coverImage {
+        large
+        extraLarge
+    }
+    studios {
+        nodes {
+            name
+            isAnimationStudio
+        }
+    }
     siteUrl
 """
 

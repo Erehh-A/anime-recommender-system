@@ -1,0 +1,31 @@
+metric,value,description
+original_unified_catalog_count,20992,Records loaded from unified_anime_catalog.csv
+music_exclusions,0,Records excluded due to Type=Music
+rx_hentai_exclusions,0,Records excluded due to Rating=Rx - Hentai
+additional_genre_hentai_exclusions,13,Additional records excluded due to standalone Hentai in Genres
+total_records_excluded,13,Total records excluded in Phase 7.1
+final_eligible_catalog_count,20979,Eligible recommendation candidate records
+missing_genres_count,2864,Eligible records with missing Genres
+missing_synopsis_count,4199,Eligible records with missing Synopsis
+both_genres_and_synopsis_missing,1577,Eligible records with both Genres and Synopsis missing
+tfidf_nonzero_vector_records,19401,Records producing non-zero TF-IDF vectors
+tfidf_zero_vector_records,1578,Records producing zero TF-IDF vectors (preserved in catalog)
+usable_catalog_percentage,92.48%,Percentage of catalog with non-zero TF-IDF vectors
+zero_vector_cat_1_both_missing,1577,Zero-vectors: missing both Genres and Synopsis
+zero_vector_cat_2_empty_after_prep,0,Zero-vectors: text became empty after preprocessing
+zero_vector_cat_3_stop_words_or_oov,1,Zero-vectors: text contains only stop words / OOV terms
+zero_vector_fallback_has_members,1578,Zero-vector records with Members (popularity) metadata available
+zero_vector_fallback_has_type,1572,Zero-vector records with Type metadata available
+zero_vector_fallback_has_kaggle_score,15,Zero-vector records with Kaggle Score available
+zero_vector_fallback_has_anilist_score,1,Zero-vector records with AniList Score available
+catalog_fallback_has_genres,18115,Catalog records with Genres available for genre-based fallback
+catalog_fallback_has_kaggle_score,12742,Catalog records with Kaggle Score available
+catalog_fallback_has_anilist_score,346,Catalog records with AniList Score available
+catalog_fallback_has_members,20731,Catalog records with Members available
+data_source_kaggle,20489,Eligible records from Kaggle
+data_source_kaggle_plus_anilist,242,Eligible records from Kaggle enriched via AniList
+data_source_anilist,248,Eligible records newly discovered from AniList
+discovery_category_releasing,90,Currently airing anime
+discovery_category_upcoming,100,Upcoming anime
+discovery_category_recent,87,Recently released anime (past 12 calendar months)
+discovery_category_none,20702,Standard Kaggle catalog entries

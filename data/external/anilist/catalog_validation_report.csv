@@ -1,0 +1,46 @@
+category,metric,value,status,details
+Structural Integrity,schema_column_count,18,PASS,Matches expected 18 columns exactly
+Structural Integrity,schema_column_order,Correct,PASS,Matches UNIFIED_SCHEMA_COLUMNS sequence
+Structural Integrity,total_catalog_rows,20992,PASS,"20,992 total unified records"
+Structural Integrity,duplicate_anime_id,0,PASS,0 duplicate non-null MAL IDs
+Structural Integrity,duplicate_anilist_id,0,PASS,0 duplicate non-null AniList IDs
+Structural Integrity,both_identifiers_missing,0,PASS,Every record has at least one valid identifier
+Structural Integrity,missing_anime_id_count,2,PASS,2 AniList-only records without MAL ID (not fabricated)
+Structural Integrity,missing_anilist_id_count,20502,INFO,"20,502 Kaggle records not matched to AniList"
+Structural Integrity,kaggle_metadata_fidelity_errors,0,PASS,"0 mismatches across all 20,744 Kaggle records"
+Structural Integrity,anilist_only_null_consistency,Consistent,PASS,All 248 AniList-only records have null for Kaggle-specific fields
+Metadata Quality,missing_name,0,PASS,0 missing primary titles
+Metadata Quality,missing_english_name,76,PASS,76 missing (0.36%)
+Metadata Quality,missing_genres,2864,INFO,"2,864 missing (13.64%)"
+Metadata Quality,missing_synopsis,4199,INFO,"4,199 missing (20.00%)"
+Metadata Quality,missing_type,36,PASS,36 missing (0.17%)
+Metadata Quality,missing_episodes,609,PASS,609 missing (2.90%)
+Metadata Quality,missing_kaggle_score,8238,INFO,"8,238 missing (39.24%)"
+Metadata Quality,missing_anilist_score,20646,INFO,"20,646 missing (98.35%), 346 populated"
+Metadata Quality,missing_image_url,248,PASS,248 missing (1.18%)
+Metadata Quality,mal_placeholder_icons,146,WARN,146 default apple-touch-icon-256.png placeholders remain
+Metadata Quality,placeholder_phrase_synopses,2,WARN,2 records contain 'No synopsis has been added'
+Metadata Quality,empty_strings_across_all_cols,0,PASS,0 empty strings
+Metadata Quality,whitespace_only_strings,0,PASS,0 whitespace-only strings
+Metadata Quality,kaggle_score_range,1.85 - 9.10,PASS,"Mean=6.48, 0 out of bounds"
+Metadata Quality,anilist_score_range,27.0 - 90.0,PASS,"Mean=66.52, 0 out of bounds"
+Metadata Quality,episodes_range,1 - 3057,PASS,"Mean=17.7, 0 zero/negative episodes"
+Content Filtering,music_type_records,0,PASS,0 Type=Music records in catalog
+Content Filtering,rx_hentai_rating_records,0,PASS,0 Rating=Rx - Hentai records in catalog
+Content Filtering,hentai_genre_records,13,WARN,13 records have 'Hentai' in Genres (Rating is R+ or NaN)
+Content Filtering,unknown_ratings_preserved,892,PASS,892 unknown/null ratings preserved intact
+Content Filtering,upcoming_anime_retained,100,PASS,100 upcoming titles preserved with missing scores/episodes
+Recommendation Readiness,both_genres_and_synopsis_missing,1577,INFO,"1,577 records (7.51%) have empty combined text"
+Recommendation Readiness,only_genres_missing,1287,PASS,"1,287 records (6.13%) have synopsis for TF-IDF"
+Recommendation Readiness,only_synopsis_missing,2622,PASS,"2,622 records (12.49%) have genres for TF-IDF"
+Recommendation Readiness,short_synopsis_under_20_chars,56,INFO,56 records (0.27%) with very brief synopses
+Recommendation Readiness,short_synopsis_under_50_chars,1482,INFO,"1,482 records (7.06%) with brief synopses"
+Recommendation Readiness,duplicate_combined_text,2649,INFO,"2,649 duplicates (mostly genre-only fallback strings)"
+Recommendation Readiness,tfidf_nonzero_vector_records,19414,PASS,"19,414 usable records with distinct TF-IDF vectors"
+Recommendation Readiness,tfidf_zero_vector_records,1578,INFO,"1,578 records (1,577 empty text + 1 OOV token text)"
+Recommendation Readiness,usable_catalog_percentage,92.48%,PASS,92.48% of the catalog is ready for recommendation modeling
+Provenance Reconciliation,phase_6_2_3_enrichment_matched,279,PASS,279 Kaggle records matched in Phase 6.2.3
+Provenance Reconciliation,enrichment_records_filtered_out,37,PASS,37 filtered out (6 Music + 31 Rx - Hentai)
+Provenance Reconciliation,kaggle_plus_anilist_in_catalog,242,PASS,Exactly 242 records (279 - 37) in final catalog
+Provenance Reconciliation,discovery_records_matched_to_kaggle,36,PASS,36 discovery records had MAL IDs matching Kaggle
+Provenance Reconciliation,duplicates_prevented_in_catalog,0,PASS,0 redundant discovery records within discovery batch

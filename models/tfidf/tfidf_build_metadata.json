@@ -1,0 +1,41 @@
+{
+  "build_timestamp": "2026-11-23T23:20:58.294323",
+  "input_catalog_path": "data/external/anilist/recommendation_catalog.csv",
+  "catalog_row_count": 20979,
+  "vectorizer_config": {
+    "max_features": 5000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "stop_words": "english",
+    "norm": "l2",
+    "use_idf": true,
+    "smooth_idf": true,
+    "sublinear_tf": false
+  },
+  "matrix_statistics": {
+    "shape": [
+      20979,
+      5000
+    ],
+    "data_type": "float64",
+    "format": "csr",
+    "nnz": 515957,
+    "density_percentage": 0.4919,
+    "sparsity_percentage": 99.5081,
+    "vocabulary_size": 5000,
+    "memory_usage_bytes": 6275404,
+    "memory_usage_mb": 5.98,
+    "zero_vector_rows": 1578,
+    "nonzero_vector_rows": 19401,
+    "usable_records_percentage": 92.48
+  },
+  "artifact_paths": {
+    "matrix_path": "models/tfidf\\tfidf_matrix.npz",
+    "vectorizer_path": "models/tfidf\\tfidf_vectorizer.joblib",
+    "row_mapping_path": "models/tfidf\\row_mapping.csv",
+    "metadata_json_path": "models/tfidf\\tfidf_build_metadata.json",
+    "report_csv_path": "models/tfidf\\tfidf_build_report.csv"
+  }
+}

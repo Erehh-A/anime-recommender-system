@@ -1,0 +1,18 @@
+metric,value,description
+catalog_row_count,20979,Total catalog input records
+matrix_rows,20979,Number of rows in TF-IDF matrix
+matrix_cols,5000,Number of features in TF-IDF matrix
+vocabulary_size,5000,Number of fitted terms / n-grams
+matrix_format,csr,Sparse matrix storage format
+data_type,float64,Element data type
+non_zero_elements_nnz,515957,Count of non-zero entries
+density_percentage,0.4919%,Percentage of non-zero entries
+sparsity_percentage,99.5081%,Percentage of zero entries
+memory_usage_mb,5.98 MB,RAM occupied by CSR sparse matrix
+zero_vector_rows,1578,Rows with all-zero TF-IDF vectors (preserved)
+nonzero_vector_rows,19401,Rows with non-zero TF-IDF vectors
+usable_records_percentage,92.48%,Percentage of catalog with discriminative vectors
+vectorizer_max_features,5000,Configured feature limit
+vectorizer_ngram_range,"(1, 2)",Unigrams and bigrams
+vectorizer_stop_words,english,English stop word filter
+vectorizer_norm,l2,Cosine-similarity compatible L2 normalization

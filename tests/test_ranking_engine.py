@@ -324,7 +324,7 @@ def test_artifact_immutability():
 
 
 def test_phase74_correction_regressions():
-    print("\\n" + "=" * 70)
+    print("\n" + "=" * 70)
     print("TEST 9: Phase 7.4 Correction Regressions")
     print("=" * 70)
 

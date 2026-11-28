@@ -531,8 +531,10 @@ class HybridRankingEngine:
                 "weights": weights.to_dict(),
                 "results": empty_df,
                 "deferred_candidates": pd.DataFrame(),
+                "excluded_candidates": pd.DataFrame(),
                 "total_candidates_retrieved": 0,
                 "total_candidates_eligible": 0,
+                "total_candidates_excluded": 0,
             }
 
         # SimilarityEngine returns a fixed nine-column schema and omits row_index.

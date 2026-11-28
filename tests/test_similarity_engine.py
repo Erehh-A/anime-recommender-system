@@ -274,6 +274,14 @@ def test_real_model_integration_and_sample_queries():
         report("Cowboy Bebop (ID 1) self-excluded", 1.0 not in bebop_df["anime_id"].values)
         report("Top match is Cowboy Bebop Movie (ID 5)", bebop_df.iloc[0]["anime_id"] == 5.0)
 
+        # Award-winning cleanup validations
+        report("Tsumiki no Ie (ID 5365) no longer in Cowboy Bebop top 10", 5365.0 not in bebop_df["anime_id"].values)
+        report("Mida (ID 54533) no longer in Cowboy Bebop top 10", 54533.0 not in bebop_df["anime_id"].values)
+        if engine.vectorizer is not None:
+            vocab = engine.vectorizer.vocabulary_
+            report("'award winning' bigram absent from vocabulary", "award winning" not in vocab)
+            report("'action award' bigram absent from vocabulary", "action award" not in vocab)
+
         # 2. Query: Death Note (anime_id=1535)
         dn_res = engine.get_similar_anime(anime_id=1535, top_k=5)
         report("Death Note query succeeded", dn_res["status"] == "success")

@@ -5,6 +5,7 @@ rx_hentai_exclusions,0,Records excluded due to Rating=Rx - Hentai
 additional_genre_hentai_exclusions,13,Additional records excluded due to standalone Hentai in Genres
 total_records_excluded,13,Total records excluded in Phase 7.1
 final_eligible_catalog_count,20979,Eligible recommendation candidate records
+award_winning_genre_tags_removed,241,Records with standalone 'Award Winning' removed from modeling text
 missing_genres_count,2864,Eligible records with missing Genres
 missing_synopsis_count,4199,Eligible records with missing Synopsis
 both_genres_and_synopsis_missing,1577,Eligible records with both Genres and Synopsis missing

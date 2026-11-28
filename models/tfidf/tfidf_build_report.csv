@@ -5,9 +5,9 @@ matrix_cols,5000,Number of features in TF-IDF matrix
 vocabulary_size,5000,Number of fitted terms / n-grams
 matrix_format,csr,Sparse matrix storage format
 data_type,float64,Element data type
-non_zero_elements_nnz,515957,Count of non-zero entries
-density_percentage,0.4919%,Percentage of non-zero entries
-sparsity_percentage,99.5081%,Percentage of zero entries
+non_zero_elements_nnz,515179,Count of non-zero entries
+density_percentage,0.4911%,Percentage of non-zero entries
+sparsity_percentage,99.5089%,Percentage of zero entries
 memory_usage_mb,5.98 MB,RAM occupied by CSR sparse matrix
 zero_vector_rows,1578,Rows with all-zero TF-IDF vectors (preserved)
 nonzero_vector_rows,19401,Rows with non-zero TF-IDF vectors

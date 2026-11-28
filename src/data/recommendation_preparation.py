@@ -86,12 +86,48 @@ def is_standalone_hentai_genre(genre_val: Any) -> bool:
     return bool(HENTAI_WORD_REGEX.search(genre_str))
 
 
+def clean_genres_for_modeling(genres: Any) -> str:
+    """
+    Clean genre string for recommendation modeling by removing standalone 'Award Winning'.
+
+    Rules:
+        - Parse genre tags as comma-separated tokens.
+        - Remove only the exact standalone 'Award Winning' tag (case-insensitive).
+        - Preserve all other genres in their original casing and order.
+        - Delimiters and whitespace stripped and normalized.
+        - Missing, null, or empty genres safely return empty string "".
+
+    Args:
+        genres: Raw genres string, list, or NaN.
+
+    Returns:
+        Cleaned comma-separated genre string, or empty string.
+    """
+    if genres is None:
+        return ""
+
+    if isinstance(genres, list):
+        tokens = [str(g).strip() for g in genres if str(g).strip()]
+    else:
+        if pd.isna(genres):
+            return ""
+        genre_str = str(genres).strip()
+        if not genre_str:
+            return ""
+        tokens = [t.strip() for t in genre_str.split(",") if t.strip()]
+
+    filtered_tokens = [t for t in tokens if t.lower() != "award winning"]
+    return ", ".join(filtered_tokens)
+
+
 def normalize_recommendation_text(genres: Any, synopsis: Any) -> str:
     """
     Prepare and normalize modeling text from Genres and Synopsis.
 
     Rules:
+        - Standalone 'Award Winning' genre tag excluded from genres (case-insensitive).
         - Synopsis HTML tags removed and entities unescaped.
+        - Legitimate occurrences of words like 'award' or 'winning' in synopsis preserved.
         - Missing values treated safely as empty strings.
         - Delimiters and multiple whitespace collapsed to a single space.
         - Leading and trailing whitespace stripped.
@@ -110,12 +146,8 @@ def normalize_recommendation_text(genres: Any, synopsis: Any) -> str:
         if raw_syn:
             syn_clean = clean_synopsis_text(raw_syn)
 
-    # Clean genres
-    gen_clean = ""
-    if genres is not None and not pd.isna(genres):
-        raw_gen = str(genres).strip()
-        if raw_gen:
-            gen_clean = raw_gen
+    # Clean genres (excluding standalone Award Winning)
+    gen_clean = clean_genres_for_modeling(genres)
 
     # Combine
     if gen_clean and syn_clean:
@@ -300,6 +332,11 @@ def prepare_recommendation_catalog(
     clean_df, filter_stats = filter_and_harden_catalog(raw_df)
 
     # Step 2: Prepare recommendation text
+    has_aw_genre = clean_df["Genres"].apply(
+        lambda g: "award winning" in [t.strip().lower() for t in str(g).split(",") if t.strip()] if pd.notna(g) else False
+    )
+    aw_removed_count = int(has_aw_genre.sum())
+
     combined_text_series = clean_df.apply(
         lambda row: normalize_recommendation_text(row.get("Genres"), row.get("Synopsis")),
         axis=1,
@@ -326,6 +363,7 @@ def prepare_recommendation_catalog(
         {"metric": "additional_genre_hentai_exclusions", "value": filter_stats["additional_genre_hentai_exclusions"], "description": "Additional records excluded due to standalone Hentai in Genres"},
         {"metric": "total_records_excluded", "value": filter_stats["total_records_excluded"], "description": "Total records excluded in Phase 7.1"},
         {"metric": "final_eligible_catalog_count", "value": filter_stats["final_eligible_catalog_count"], "description": "Eligible recommendation candidate records"},
+        {"metric": "award_winning_genre_tags_removed", "value": aw_removed_count, "description": "Records with standalone 'Award Winning' removed from modeling text"},
         {"metric": "missing_genres_count", "value": int(clean_df["Genres"].isna().sum()), "description": "Eligible records with missing Genres"},
         {"metric": "missing_synopsis_count", "value": int(clean_df["Synopsis"].isna().sum()), "description": "Eligible records with missing Synopsis"},
         {"metric": "both_genres_and_synopsis_missing", "value": int((clean_df["Genres"].isna() & clean_df["Synopsis"].isna()).sum()), "description": "Eligible records with both Genres and Synopsis missing"},

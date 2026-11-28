@@ -29,6 +29,7 @@ sys.path.insert(0, PROJECT_ROOT)
 from src.data.recommendation_preparation import (
     filter_and_harden_catalog,
     is_standalone_hentai_genre,
+    clean_genres_for_modeling,
     normalize_recommendation_text,
     analyze_zero_vectors_and_fallbacks,
     prepare_recommendation_catalog,
@@ -182,6 +183,63 @@ def test_schema_and_score_separation():
         report("No standalone Hentai in Genres remaining", clean_df["Genres"].apply(is_standalone_hentai_genre).sum() == 0)
 
 
+def test_award_winning_genre_removal():
+    print("\n" + "=" * 70)
+    print("TEST 7: Standalone 'Award Winning' Genre Removal (Phase 7.3.1)")
+    print("=" * 70)
+
+    # 1. Exact standalone removal
+    g1 = clean_genres_for_modeling("Action, Award Winning, Sci-Fi")
+    report("Exact removal from 'Action, Award Winning, Sci-Fi'", g1 == "Action, Sci-Fi", f"got '{g1}'")
+
+    # 2. Case-insensitive matching
+    g2 = clean_genres_for_modeling("Drama, award winning, Fantasy")
+    report("Matches lowercase 'award winning'", g2 == "Drama, Fantasy", f"got '{g2}'")
+    g3 = clean_genres_for_modeling("AWARD WINNING, Comedy")
+    report("Matches uppercase 'AWARD WINNING'", g3 == "Comedy", f"got '{g3}'")
+
+    # 3. Only 'Award Winning' returns empty string
+    g4 = clean_genres_for_modeling("Award Winning")
+    report("Standalone single 'Award Winning' returns empty string", g4 == "", f"got '{g4}'")
+    g5 = clean_genres_for_modeling("  award winning  ")
+    report("Whitespace-padded 'award winning' returns empty string", g5 == "", f"got '{g5}'")
+
+    # 4. List format support
+    g6 = clean_genres_for_modeling(["Action", "Award Winning", "Sci-Fi"])
+    report("List of genres removes 'Award Winning'", g6 == "Action, Sci-Fi", f"got '{g6}'")
+
+    # 5. Missing and malformed values
+    report("None returns empty string", clean_genres_for_modeling(None) == "")
+    report("NaN returns empty string", clean_genres_for_modeling(np.nan) == "")
+    report("Empty string returns empty string", clean_genres_for_modeling("") == "")
+    report("Whitespace string returns empty string", clean_genres_for_modeling("   ") == "")
+
+    # 6. Legitimate synopsis occurrences of award-related words preserved
+    syn = "An award-winning director created this winning piece that won an award."
+    norm_text = normalize_recommendation_text("Action, Award Winning, Sci-Fi", syn)
+    report("Removes Award Winning from genres in combined_text", "Award Winning" not in norm_text)
+    report("Preserves Action and Sci-Fi in combined_text", "Action, Sci-Fi" in norm_text)
+    report("Preserves 'award-winning' in synopsis", "award-winning director" in norm_text)
+    report("Preserves 'winning' in synopsis", "winning piece" in norm_text)
+    report("Preserves 'won an award' in synopsis", "won an award" in norm_text)
+
+    # 7. Non-standalone genre safety (does not delete if part of another phrase)
+    g7 = clean_genres_for_modeling("Award Winning Animation, Action")
+    report("Preserves non-standalone 'Award Winning Animation'", g7 == "Award Winning Animation, Action", f"got '{g7}'")
+
+    # 8. Recommendation catalog verification
+    cat = pd.read_csv("data/external/anilist/recommendation_catalog.csv")
+    has_aw_genre = cat["Genres"].fillna("").apply(
+        lambda g: "award winning" in [t.strip().lower() for t in str(g).split(",") if t.strip()]
+    )
+    report("Original Genres metadata still retains Award Winning (241 titles)", has_aw_genre.sum() == 241)
+
+    # Check that Cowboy Bebop combined_text does not contain 'Award Winning'
+    cb = cat[cat["anime_id"] == 1].iloc[0]
+    report("Cowboy Bebop combined_text excludes 'Award Winning'", "Award Winning" not in cb["combined_text"])
+    report("Cowboy Bebop combined_text begins with 'Action, Sci-Fi'", cb["combined_text"].startswith("Action, Sci-Fi"))
+
+
 def test_source_file_immutability():
     print("\n" + "=" * 70)
     print("TEST 6: Source File Immutability")
@@ -212,6 +270,7 @@ if __name__ == "__main__":
     test_text_normalization()
     test_zero_vector_and_fallback_analysis()
     test_schema_and_score_separation()
+    test_award_winning_genre_removal()
     test_source_file_immutability()
 
     print("\n" + "=" * 70)

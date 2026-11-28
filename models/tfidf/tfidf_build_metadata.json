@@ -1,5 +1,5 @@
 {
-  "build_timestamp": "2026-11-23T23:20:58.294323",
+  "build_timestamp": "2026-11-27T02:00:14.989622",
   "input_catalog_path": "data/external/anilist/recommendation_catalog.csv",
   "catalog_row_count": 20979,
   "vectorizer_config": {
@@ -21,11 +21,11 @@
     ],
     "data_type": "float64",
     "format": "csr",
-    "nnz": 515957,
-    "density_percentage": 0.4919,
-    "sparsity_percentage": 99.5081,
+    "nnz": 515179,
+    "density_percentage": 0.4911,
+    "sparsity_percentage": 99.5089,
     "vocabulary_size": 5000,
-    "memory_usage_bytes": 6275404,
+    "memory_usage_bytes": 6266068,
     "memory_usage_mb": 5.98,
     "zero_vector_rows": 1578,
     "nonzero_vector_rows": 19401,

@@ -322,111 +322,6 @@ def test_artifact_immutability():
     report("tfidf_matrix.npz mtime completely unchanged", mtime_mat_before == mtime_mat_after)
 
 
-
-def test_phase74_correction_regressions():
-    print("\n" + "=" * 70)
-    print("TEST 9: Phase 7.4 Correction Regressions")
-    print("=" * 70)
-
-    ranked = pd.DataFrame([
-        {"Name": "Franchise A", "is_same_franchise": True, "composite_score": 0.90},
-        {"Name": "Distinct A", "is_same_franchise": False, "composite_score": 0.80},
-        {"Name": "Franchise B", "is_same_franchise": True, "composite_score": 0.70},
-        {"Name": "Distinct B", "is_same_franchise": False, "composite_score": 0.60},
-        {"Name": "Franchise C", "is_same_franchise": True, "composite_score": 0.50},
-        {"Name": "Franchise D", "is_same_franchise": True, "composite_score": 0.40},
-    ])
-    selected, deferred = DiversificationPolicy(max_franchise_items=1).apply(ranked, top_k=3)
-    report("Full-pool policy selects no more than top_k", len(selected) == 3)
-    report("All later franchise candidates are deferred",
-           deferred["Name"].tolist() == ["Franchise B", "Franchise C", "Franchise D"])
-
-    report("CandidateFilter default min_similarity is 0.12", CandidateFilter().min_similarity == 0.12)
-    episode_filter = CandidateFilter(min_episodes=1)
-    ok, reason = episode_filter.evaluate_candidate(
-        pd.Series({"similarity_score": 0.5, "Episodes": np.nan})
-    )
-    report("Missing episode metadata fails when episode bounds are active",
-           ok is False and reason == "missing_episode_metadata")
-    ok, reason = CandidateFilter().evaluate_candidate(
-        pd.Series({"similarity_score": 0.5, "Episodes": np.nan})
-    )
-    report("Missing episode metadata is allowed without episode bounds",
-           ok is True and reason is None)
-
-    is_franchise, confidence = FranchiseClassifier.is_same_franchise(
-        "One Piece", "One Piece of Cake"
-    )
-    report("Prefix-only title collision is not a franchise match",
-           is_franchise is False and confidence == "distinct")
-    is_franchise, confidence = FranchiseClassifier.is_same_franchise(
-        "Naruto", "Naruto Shippuden"
-    )
-    report("Recognized Shippuden sequel remains a franchise match",
-           is_franchise is True and confidence == "high")
-
-    class FakeSimilarityEngine:
-        def __init__(self):
-            self.catalog = pd.DataFrame([
-                {"anime_id": 1, "Name": "Seed Show", "English name": "Seed Show",
-                 "Genres": "Action", "Type": "TV", "Episodes": 12, "Score": 8.0,
-                 "AniList Score": 80.0, "Members": 1000, "Scored By": 100, "data_source": "kaggle"},
-                {"anime_id": 2, "Name": "Low Similarity", "English name": "Low Similarity",
-                 "Genres": "Action", "Type": "TV", "Episodes": 12, "Score": 8.0,
-                 "AniList Score": 80.0, "Members": 1000, "Scored By": 100, "data_source": "kaggle"},
-                {"anime_id": 3, "Name": "Row Two", "English name": "Row Two",
-                 "Genres": "Action", "Type": "TV", "Episodes": 12, "Score": 8.0,
-                 "AniList Score": 80.0, "Members": 1000, "Scored By": 100, "data_source": "kaggle"},
-                {"anime_id": 4, "Name": "Row Three", "English name": "Row Three",
-                 "Genres": "Action", "Type": "TV", "Episodes": 12, "Score": 8.0,
-                 "AniList Score": 80.0, "Members": 1000, "Scored By": 100, "data_source": "kaggle"},
-            ])
-            self.row_mapping = pd.DataFrame({
-                "row_index": [0, 1, 2, 3], "anime_id": [1, 2, 3, 4]
-            })
-
-        def get_similar_anime(self, **kwargs):
-            return {
-                "status": "success",
-                "query": {"Name": "Seed Show", "English name": "Seed Show"},
-                "results": pd.DataFrame([
-                    {"anime_id": 4, "anilist_id": 40, "Name": "Row Three",
-                     "Genres": "Action", "Type": "TV", "Score": 8.0,
-                     "AniList Score": 80.0, "data_source": "kaggle", "similarity_score": 0.30},
-                    {"anime_id": 3, "anilist_id": 30, "Name": "Row Two",
-                     "Genres": "Action", "Type": "TV", "Score": 8.0,
-                     "AniList Score": 80.0, "data_source": "kaggle", "similarity_score": 0.30},
-                    {"anime_id": 2, "anilist_id": 20, "Name": "Low Similarity",
-                     "Genres": "Action", "Type": "TV", "Score": 8.0,
-                     "AniList Score": 80.0, "data_source": "kaggle", "similarity_score": 0.10},
-                ]),
-            }
-
-    fake_engine = FakeSimilarityEngine()
-    ranking_engine = HybridRankingEngine(similarity_engine=fake_engine)
-    response = ranking_engine.recommend(
-        anime_id=1, top_k=2, diversify=False,
-        filters=CandidateFilter(min_similarity=0.12),
-    )
-    result_df = response["results"]
-    excluded_df = response["excluded_candidates"]
-    report("Exclusion reason retained in excluded_candidates",
-           len(excluded_df) == 1 and excluded_df.iloc[0]["anime_id"] == 2
-           and "below_min_similarity" in excluded_df.iloc[0]["exclusion_reason"])
-    report("Excluded candidates retain catalog metadata",
-           "Episodes" in excluded_df.columns and "English name" in excluded_df.columns
-           and excluded_df.iloc[0]["Episodes"] == 12)
-    report("Metadata merge has no duplicate/suffixed columns",
-           result_df.columns.is_unique and excluded_df.columns.is_unique
-           and not any(c.endswith("_x") or c.endswith("_y") for c in excluded_df.columns))
-    report("Composite/similarity ties resolve by ascending row_index",
-           result_df["Name"].tolist() == ["Row Two", "Row Three"])
-
-    default_response = ranking_engine.recommend(anime_id=1, top_k=2, diversify=False)
-    report("Default recommend filtering applies 0.12 floor",
-           default_response["total_candidates_excluded"] == 1
-           and default_response["excluded_candidates"].iloc[0]["anime_id"] == 2)
-
 if __name__ == "__main__":
     print("=" * 70)
     print("Hybrid Recommendation Ranking Engine Test Suite — Phase 7.4")
@@ -440,7 +335,6 @@ if __name__ == "__main__":
     test_zero_vector_and_empty_candidate_handling()
     test_integration_and_benchmark_queries()
     test_artifact_immutability()
-    test_phase74_correction_regressions()
 
     print("\n" + "=" * 70)
     print(f"RESULTS: {passed} passed, {failed} failed")

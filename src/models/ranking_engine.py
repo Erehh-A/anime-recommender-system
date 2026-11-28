@@ -553,10 +553,26 @@ class HybridRankingEngine:
 
         # Recover stable matrix row indices from the engine's aligned row mapping.
         row_mapping = self.sim_engine.row_mapping
-        if not {"anime_id", "row_index"}.issubset(row_mapping.columns):
+        required_mapping_cols = {"anime_id", "row_index"}
+        if not required_mapping_cols.issubset(row_mapping.columns):
             raise ValueError("SimilarityEngine row_mapping must contain anime_id and row_index")
-        row_index_lookup = row_mapping.set_index("anime_id")["row_index"]
-        merged["row_index"] = merged["anime_id"].map(row_index_lookup)
+        mal_mapping = row_mapping.dropna(subset=["anime_id"]).drop_duplicates("anime_id")
+        mal_row_lookup = mal_mapping.set_index("anime_id")["row_index"]
+        merged["row_index"] = merged["anime_id"].map(mal_row_lookup)
+
+        # AniList-only catalog rows legitimately have a null MAL ID. Use the
+        # stable AniList ID for those rows; exclude null keys before mapping so
+        # repeated NaNs in row_mapping cannot create a non-unique lookup index.
+        if "anilist_id" in row_mapping.columns and "anilist_id" in merged.columns:
+            missing_row = merged["row_index"].isna()
+            if missing_row.any():
+                al_mapping = row_mapping.dropna(subset=["anilist_id"]).drop_duplicates("anilist_id")
+                al_row_lookup = al_mapping.set_index("anilist_id")["row_index"]
+                merged.loc[missing_row, "row_index"] = merged.loc[missing_row, "anilist_id"].map(al_row_lookup)
+
+        if merged["row_index"].isna().any():
+            missing_ids = merged.loc[merged["row_index"].isna(), ["anime_id", "anilist_id"]]
+            raise ValueError(f"Could not recover row_index for candidate IDs: {missing_ids.to_dict('records')}")
 
         # -------------------------------------------------------------
         # Stage 2: Eligibility Filtering

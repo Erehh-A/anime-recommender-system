@@ -239,7 +239,7 @@ class CandidateFilter:
     allowed_types: Optional[list[str]] = None
     min_episodes: Optional[int] = None
     max_episodes: Optional[int] = None
-    min_similarity: float = 0.0
+    min_similarity: float = 0.12
 
     def evaluate_candidate(self, row: pd.Series) -> tuple[bool, Optional[str]]:
         """
@@ -248,29 +248,35 @@ class CandidateFilter:
         Returns:
             Tuple of (is_eligible, failure_reason_or_None).
         """
-        # Similarity floor
-        sim = row.get("similarity_score", 0.0)
-        if pd.notna(sim) and sim < self.min_similarity:
+        sim = row.get("similarity_score", np.nan)
+        if pd.isna(sim):
+            return False, "missing_similarity"
+        try:
+            sim = float(sim)
+        except (ValueError, TypeError):
+            return False, "invalid_similarity"
+        if sim < self.min_similarity:
             return False, f"below_min_similarity ({sim:.4f} < {self.min_similarity:.4f})"
 
-        # Media Type
         if self.allowed_types:
             cand_type = str(row.get("Type", "")).strip()
             allowed_clean = [t.strip().lower() for t in self.allowed_types]
             if cand_type.lower() not in allowed_clean:
                 return False, f"type_not_allowed ({cand_type})"
 
-        # Episode Bounds
-        episodes = row.get("Episodes")
-        if pd.notna(episodes):
+        has_episode_bound = self.min_episodes is not None or self.max_episodes is not None
+        if has_episode_bound:
+            episodes = row.get("Episodes", np.nan)
+            if pd.isna(episodes):
+                return False, "missing_episode_metadata"
             try:
                 ep_count = float(episodes)
-                if self.min_episodes is not None and ep_count < self.min_episodes:
-                    return False, f"episodes_below_min ({ep_count} < {self.min_episodes})"
-                if self.max_episodes is not None and ep_count > self.max_episodes:
-                    return False, f"episodes_above_max ({ep_count} > {self.max_episodes})"
             except (ValueError, TypeError):
-                pass
+                return False, "invalid_episode_metadata"
+            if self.min_episodes is not None and ep_count < self.min_episodes:
+                return False, f"episodes_below_min ({ep_count} < {self.min_episodes})"
+            if self.max_episodes is not None and ep_count > self.max_episodes:
+                return False, f"episodes_above_max ({ep_count} > {self.max_episodes})"
 
         return True, None
 
@@ -279,7 +285,7 @@ class CandidateFilter:
 # 4. Franchise Classifier & Diversification Policy
 # ---------------------------------------------------------------------------
 _FRANCHISE_DELIMITER_REGEX = re.compile(
-    r"\s*(?::|—|-|\bseason\b|\bmovie\b|\bpart\b|\bthe final\b|\bova\b|\bspecial\b|\bfilm\b|\bthe movie\b).*$",
+    r"\s*(?::|—|–|-|\bseason\b|\bmovie\b|\bpart\b|\bthe final\b|\bova\b|\bspecial\b|\bfilm\b|\bthe movie\b|\bshippuden\b).*$",
     re.IGNORECASE,
 )
 
@@ -324,24 +330,16 @@ class FranchiseClassifier:
         if not seed_stem or not cand_stem:
             return False, "unknown"
 
-        # Check exact root stem match (minimum 3 characters to avoid generic abbreviations)
-        if len(seed_stem) >= 3 and len(cand_stem) >= 3:
-            if seed_stem == cand_stem:
-                return True, "high"
-            if cand_name.lower().startswith(seed_stem + " ") or cand_name.lower().startswith(seed_stem + ":"):
-                return True, "high"
-            if seed_name.lower().startswith(cand_stem + " ") or seed_name.lower().startswith(cand_stem + ":"):
-                return True, "high"
+        # Exact normalized roots avoid false positives from arbitrary prefixes.
+        if len(seed_stem) >= 3 and len(cand_stem) >= 3 and seed_stem == cand_stem:
+            return True, "high"
 
-        # Check English name stem if available
+        # Apply the same exact-root rule to English titles.
         if seed_english and cand_english and pd.notna(seed_english) and pd.notna(cand_english):
             seed_en_stem = cls.extract_root_stem(seed_english)
             cand_en_stem = cls.extract_root_stem(cand_english)
-            if len(seed_en_stem) >= 3 and len(cand_en_stem) >= 3:
-                if seed_en_stem == cand_en_stem:
-                    return True, "high"
-                if cand_english.lower().startswith(seed_en_stem + " ") or cand_english.lower().startswith(seed_en_stem + ":"):
-                    return True, "high"
+            if len(seed_en_stem) >= 3 and len(cand_en_stem) >= 3 and seed_en_stem == cand_en_stem:
+                return True, "high"
 
         return False, "distinct"
 
@@ -387,26 +385,25 @@ class DiversificationPolicy:
         deferred_rows = []
         franchise_count = 0
 
+        # Process the entire ranked pool so later franchise candidates are
+        # retained as deferred even after top_k recommendations are selected.
         for _, row in ranked_df.iterrows():
             is_franchise = bool(row.get("is_same_franchise", False))
 
-            if is_franchise:
-                if franchise_count < self.max_franchise_items:
-                    franchise_count += 1
-                    row_dict = row.to_dict()
-                    row_dict["selection_status"] = "selected"
-                    selected_rows.append(row_dict)
-                else:
-                    row_dict = row.to_dict()
-                    row_dict["selection_status"] = "deferred_franchise_cap"
-                    deferred_rows.append(row_dict)
-            else:
+            if is_franchise and franchise_count >= self.max_franchise_items:
                 row_dict = row.to_dict()
-                row_dict["selection_status"] = "selected"
-                selected_rows.append(row_dict)
+                row_dict["selection_status"] = "deferred_franchise_cap"
+                deferred_rows.append(row_dict)
+                continue
 
             if len(selected_rows) >= top_k:
-                break
+                continue
+
+            row_dict = row.to_dict()
+            row_dict["selection_status"] = "selected"
+            selected_rows.append(row_dict)
+            if is_franchise:
+                franchise_count += 1
 
         selected_df = pd.DataFrame(selected_rows)
         if not selected_df.empty:
@@ -514,6 +511,7 @@ class HybridRankingEngine:
                 "weights": weights.to_dict(),
                 "results": empty_df,
                 "deferred_candidates": pd.DataFrame(),
+                "excluded_candidates": pd.DataFrame(),
                 "total_candidates_retrieved": 0,
                 "total_candidates_eligible": 0,
             }
@@ -537,23 +535,44 @@ class HybridRankingEngine:
                 "total_candidates_eligible": 0,
             }
 
-        # Enrich candidate pool with catalog metadata (Members, Scored By, English name, Episodes)
-        enrich_cols = [c for c in ["anime_id", "English name", "Episodes", "Members", "Scored By"] if c in self.catalog.columns]
-        merged = raw_candidates.merge(self.catalog[enrich_cols], on="anime_id", how="left")
+        # SimilarityEngine returns a fixed nine-column schema and omits row_index.
+        # Merge only catalog fields absent from retrieval results to avoid suffixes.
+        enrich_cols = [
+            c for c in ["English name", "Episodes", "Members", "Scored By"]
+            if c in self.catalog.columns and c not in raw_candidates.columns
+        ]
+        if enrich_cols:
+            metadata = self.catalog[["anime_id", *enrich_cols]]
+            merged = raw_candidates.merge(
+                metadata, on="anime_id", how="left", validate="many_to_one"
+            )
+        else:
+            merged = raw_candidates.copy()
+
+        # Recover stable matrix row indices from the engine's aligned row mapping.
+        row_mapping = self.sim_engine.row_mapping
+        if not {"anime_id", "row_index"}.issubset(row_mapping.columns):
+            raise ValueError("SimilarityEngine row_mapping must contain anime_id and row_index")
+        row_index_lookup = row_mapping.set_index("anime_id")["row_index"]
+        merged["row_index"] = merged["anime_id"].map(row_index_lookup)
 
         # -------------------------------------------------------------
         # Stage 2: Eligibility Filtering
         # -------------------------------------------------------------
+        active_filters = filters if filters is not None else CandidateFilter()
         eligible_rows = []
-        if filters:
-            for _, r in merged.iterrows():
-                is_eligible, reason = filters.evaluate_candidate(r)
-                if is_eligible:
-                    eligible_rows.append(r)
-            candidates = pd.DataFrame(eligible_rows) if eligible_rows else pd.DataFrame(columns=merged.columns)
-        else:
-            candidates = merged.copy()
+        excluded_rows = []
+        for _, r in merged.iterrows():
+            is_eligible, reason = active_filters.evaluate_candidate(r)
+            if is_eligible:
+                eligible_rows.append(r.to_dict())
+            else:
+                excluded = r.to_dict()
+                excluded["exclusion_reason"] = reason
+                excluded_rows.append(excluded)
 
+        candidates = pd.DataFrame(eligible_rows) if eligible_rows else pd.DataFrame(columns=merged.columns)
+        excluded_candidates = pd.DataFrame(excluded_rows)
         total_eligible = len(candidates)
         if candidates.empty:
             empty_df = pd.DataFrame(columns=FINAL_RECOMMENDATION_COLUMNS)
@@ -567,8 +586,10 @@ class HybridRankingEngine:
                 "weights": weights.to_dict(),
                 "results": empty_df,
                 "deferred_candidates": pd.DataFrame(),
+                "excluded_candidates": excluded_candidates,
                 "total_candidates_retrieved": len(raw_candidates),
                 "total_candidates_eligible": 0,
+                "total_candidates_excluded": len(excluded_candidates),
             }
 
         # -------------------------------------------------------------
@@ -630,8 +651,9 @@ class HybridRankingEngine:
 
         # Deterministic sorting: (-composite_score, -similarity_score, row_index)
         candidates = candidates.sort_values(
-            by=["composite_score", "sim_signal"],
-            ascending=[False, False],
+            by=["composite_score", "sim_signal", "row_index"],
+            ascending=[False, False, True],
+            kind="mergesort",
         ).reset_index(drop=True)
 
         # -------------------------------------------------------------
@@ -657,8 +679,10 @@ class HybridRankingEngine:
             "weights": weights.to_dict(),
             "results": selected_df,
             "deferred_candidates": deferred_df,
+            "excluded_candidates": excluded_candidates,
             "total_candidates_retrieved": len(raw_candidates),
             "total_candidates_eligible": total_eligible,
+            "total_candidates_excluded": len(excluded_candidates),
         }
 
 

@@ -537,42 +537,48 @@ class HybridRankingEngine:
                 "total_candidates_excluded": 0,
             }
 
-        # SimilarityEngine returns a fixed nine-column schema and omits row_index.
-        # Merge only catalog fields absent from retrieval results to avoid suffixes.
-        enrich_cols = [
-            c for c in ["English name", "Episodes", "Members", "Scored By"]
-            if c in self.catalog.columns and c not in raw_candidates.columns
-        ]
-        if enrich_cols:
-            metadata = self.catalog[["anime_id", *enrich_cols]]
-            merged = raw_candidates.merge(
-                metadata, on="anime_id", how="left", validate="many_to_one"
-            )
-        else:
-            merged = raw_candidates.copy()
-
-        # Recover stable matrix row indices from the engine's aligned row mapping.
-        row_mapping = self.sim_engine.row_mapping
+        # SimilarityEngine result rows preserve catalog identifiers but omit row_index.
+        # Resolve candidates against the aligned row_mapping, then enrich by row position.
+        row_mapping = self.sim_engine.row_mapping.reset_index(drop=True)
         required_mapping_cols = {"anime_id", "row_index"}
         if not required_mapping_cols.issubset(row_mapping.columns):
             raise ValueError("SimilarityEngine row_mapping must contain anime_id and row_index")
-        mal_mapping = row_mapping.dropna(subset=["anime_id"]).drop_duplicates("anime_id")
+        if len(self.catalog) != len(row_mapping):
+            raise ValueError("Ranking catalog and SimilarityEngine row_mapping are not row-aligned")
+
+        mal_mapping = row_mapping.dropna(subset=["anime_id"])
+        if mal_mapping["anime_id"].duplicated().any():
+            raise ValueError("Duplicate non-null anime_id values found in SimilarityEngine row_mapping")
         mal_row_lookup = mal_mapping.set_index("anime_id")["row_index"]
+        merged = raw_candidates.copy()
         merged["row_index"] = merged["anime_id"].map(mal_row_lookup)
 
-        # AniList-only catalog rows legitimately have a null MAL ID. Use the
-        # stable AniList ID for those rows; exclude null keys before mapping so
-        # repeated NaNs in row_mapping cannot create a non-unique lookup index.
+        # AniList-only records may share a null MAL ID. Resolve them by their
+        # non-null AniList IDs instead of merging on null anime_id values.
         if "anilist_id" in row_mapping.columns and "anilist_id" in merged.columns:
+            al_mapping = row_mapping.dropna(subset=["anilist_id"])
+            if al_mapping["anilist_id"].duplicated().any():
+                raise ValueError("Duplicate non-null anilist_id values found in SimilarityEngine row_mapping")
+            al_row_lookup = al_mapping.set_index("anilist_id")["row_index"]
             missing_row = merged["row_index"].isna()
             if missing_row.any():
-                al_mapping = row_mapping.dropna(subset=["anilist_id"]).drop_duplicates("anilist_id")
-                al_row_lookup = al_mapping.set_index("anilist_id")["row_index"]
                 merged.loc[missing_row, "row_index"] = merged.loc[missing_row, "anilist_id"].map(al_row_lookup)
 
         if merged["row_index"].isna().any():
             missing_ids = merged.loc[merged["row_index"].isna(), ["anime_id", "anilist_id"]]
             raise ValueError(f"Could not recover row_index for candidate IDs: {missing_ids.to_dict('records')}")
+
+        merged["row_index"] = merged["row_index"].astype(int)
+        # Positional enrichment is safe because SimilarityEngine enforces that
+        # catalog and row_mapping have the same number and order of rows.
+        enrich_cols = [
+            c for c in ["English name", "Episodes", "Members", "Scored By"]
+            if c in self.catalog.columns and c not in merged.columns
+        ]
+        if enrich_cols:
+            aligned_metadata = self.catalog.reset_index(drop=True)
+            for col in enrich_cols:
+                merged[col] = aligned_metadata.iloc[merged["row_index"].to_numpy()][col].to_numpy()
 
         # -------------------------------------------------------------
         # Stage 2: Eligibility Filtering

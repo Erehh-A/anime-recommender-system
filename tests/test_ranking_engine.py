@@ -389,11 +389,15 @@ def test_phase74_correction_regressions():
                  "Genres": "Action", "Type": "TV", "Episodes": 12, "Score": np.nan,
                  "AniList Score": 80.0, "Members": 1000, "Scored By": 100,
                  "data_source": "anilist"},
+                {"anime_id": np.nan, "Name": "Second AniList Only", "English name": "Second AniList Only",
+                 "Genres": "Action", "Type": "TV", "Episodes": 12, "Score": np.nan,
+                 "AniList Score": 80.0, "Members": 1000, "Scored By": 100,
+                 "data_source": "anilist"},
             ])
             self.row_mapping = pd.DataFrame({
-                "row_index": [0, 1, 2, 3, 4],
-                "anime_id": [1, 2, 3, 4, np.nan],
-                "anilist_id": [10, 20, 30, 40, 50],
+                "row_index": [0, 1, 2, 3, 4, 5],
+                "anime_id": [1, 2, 3, 4, np.nan, np.nan],
+                "anilist_id": [10, 20, 30, 40, 50, 60],
             })
 
         def get_similar_anime(self, **kwargs):
@@ -414,12 +418,15 @@ def test_phase74_correction_regressions():
                     {"anime_id": np.nan, "anilist_id": 50, "Name": "AniList Only",
                      "Genres": "Action", "Type": "TV", "Score": np.nan,
                      "AniList Score": 80.0, "data_source": "anilist", "similarity_score": 0.30},
+                    {"anime_id": np.nan, "anilist_id": 60, "Name": "Second AniList Only",
+                     "Genres": "Action", "Type": "TV", "Score": np.nan,
+                     "AniList Score": 80.0, "data_source": "anilist", "similarity_score": 0.30},
                 ]),
             }
 
     ranking_engine = HybridRankingEngine(similarity_engine=FakeSimilarityEngine())
     response = ranking_engine.recommend(
-        anime_id=1, top_k=3, diversify=False,
+        anime_id=1, top_k=4, diversify=False,
         filters=CandidateFilter(min_similarity=0.12),
     )
     result_df = response["results"]
@@ -433,8 +440,8 @@ def test_phase74_correction_regressions():
     report("Metadata merge has no duplicate/suffixed columns",
            result_df.columns.is_unique and excluded_df.columns.is_unique
            and not any(c.endswith("_x") or c.endswith("_y") for c in excluded_df.columns))
-    report("Stable row_index ordering includes AniList-only candidates",
-           result_df["Name"].tolist() == ["Row Two", "Row Three", "AniList Only"])
+    report("Stable row_index ordering includes both AniList-only candidates with null MAL IDs",
+           result_df["Name"].tolist() == ["Row Two", "Row Three", "AniList Only", "Second AniList Only"])
 
     default_response = ranking_engine.recommend(anime_id=1, top_k=2, diversify=False)
     report("Default recommend filtering applies 0.12 floor",

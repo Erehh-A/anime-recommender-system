@@ -45,7 +45,7 @@ img {
 
 /* Focus Accessibility */
 :focus-visible {
-  outline: 2px solid var(--lavender);
+  outline: 2px solid var(--cyan);
   outline-offset: 2px;
 }
 
@@ -63,13 +63,13 @@ img {
   z-index: 1;
   flex: 1;
   width: 100%;
-  animation: pageFadeIn 260ms ease-out;
+  animation: pageFadeIn 300ms cubic-bezier(0.2, 0, 0, 1);
 }
 
 @keyframes pageFadeIn {
   from {
     opacity: 0;
-    transform: translateY(4px);
+    transform: translateY(8px);
   }
   to {
     opacity: 1;
@@ -85,7 +85,7 @@ img {
 }
 
 .page-section {
-  padding: 44px 0 72px;
+  padding: 44px 0 80px;
 }
 
 /* Japanese Decorative Labels */
@@ -98,9 +98,9 @@ img {
 
 .jp-text {
   font-family: var(--font-jp);
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   font-weight: 500;
-  color: var(--lavender);
+  color: var(--cyan);
   letter-spacing: 0.06em;
 }
 
@@ -116,10 +116,10 @@ img {
 }
 
 .page-title {
-  font-size: clamp(1.75rem, 3vw, 2.3rem);
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  line-height: 1.22;
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
   color: var(--text-primary);
   margin-top: 8px;
 }
@@ -128,10 +128,10 @@ img {
   margin-top: 10px;
   font-size: 0.98rem;
   color: var(--text-secondary);
-  max-width: 650px;
+  max-width: 660px;
 }
 
-/* Buttons */
+/* Purposeful Buttons (No generic neon glow on every button) */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -141,7 +141,7 @@ img {
   padding: 0 20px;
   border-radius: var(--radius-sm);
   font-size: 0.9rem;
-  font-weight: 500;
+  font-weight: 600;
   cursor: pointer;
   border: 1px solid transparent;
   transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
@@ -149,7 +149,7 @@ img {
 }
 
 .btn:active:not(:disabled) {
-  transform: scale(0.98);
+  transform: scale(0.985);
 }
 
 .btn:disabled {
@@ -158,26 +158,25 @@ img {
 }
 
 .btn-primary {
-  background-color: var(--lavender);
-  color: #1A2230;
-  border-color: var(--lavender);
-  font-weight: 600;
+  background-color: var(--crimson);
+  color: #FFFFFF;
+  border-color: rgba(255, 130, 145, 0.35);
 }
 
 .btn-primary:hover:not(:disabled) {
-  background-color: var(--accent-hover);
-  border-color: var(--accent-hover);
+  background-color: #EC4B5F;
+  border-color: rgba(255, 165, 176, 0.55);
 }
 
 .btn-secondary {
-  background-color: var(--surface);
+  background-color: rgba(17, 24, 41, 0.88);
   color: var(--text-primary);
   border-color: var(--border);
 }
 
 .btn-secondary:hover:not(:disabled) {
   background-color: var(--surface-elevated);
-  border-color: var(--accent);
+  border-color: var(--cyan-border);
 }
 
 .btn-ghost {
@@ -188,7 +187,7 @@ img {
 
 .btn-ghost:hover:not(:disabled) {
   color: var(--text-primary);
-  background-color: var(--surface);
+  background-color: var(--surface-elevated);
 }
 
 .btn-sm {
@@ -239,7 +238,7 @@ img {
 .input:focus,
 .select:focus {
   outline: none;
-  border-color: var(--lavender);
+  border-color: var(--cyan);
   background-color: var(--surface-elevated);
 }
 
@@ -249,7 +248,7 @@ img {
 
 /* Surface Panels */
 .panel {
-  background-color: var(--surface);
+  background-color: rgba(17, 24, 41, 0.86);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
   padding: 24px;
@@ -260,13 +259,13 @@ img {
 .anime-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
-  gap: 20px;
+  gap: 22px;
 }
 
 /* Status States */
 .state-box {
   border: 1px solid var(--border-subtle);
-  background-color: var(--surface);
+  background-color: rgba(17, 24, 41, 0.88);
   border-radius: var(--radius-md);
   padding: 48px 24px;
   text-align: center;
@@ -293,7 +292,8 @@ img {
   width: 26px;
   height: 26px;
   border: 2.5px solid var(--border);
-  border-top-color: var(--lavender);
+  border-top-color: var(--crimson);
+  border-right-color: var(--cyan);
   border-radius: 50%;
   animation: spin 0.75s linear infinite;
 }
@@ -320,7 +320,7 @@ img {
   }
 
   .page-section {
-    padding: 32px 0 56px;
+    padding: 32px 0 64px;
   }
 
   .anime-grid {

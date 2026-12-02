@@ -1,8 +1,11 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { getDisplayTitle, getSecondaryTitle, getBestScore, parseGenres } from '../api/anime';
 
 export default function AnimeDetailModal({ anime, onClose }) {
+  const [imgError, setImgError] = useState(false);
+
   useEffect(() => {
+    setImgError(false);
     if (!anime) return;
     const handleKey = (e) => {
       if (e.key === 'Escape') onClose();
@@ -22,6 +25,8 @@ export default function AnimeDetailModal({ anime, onClose }) {
       ? Math.round(anime.Episodes)
       : null;
 
+  const showImage = Boolean(anime['Image URL']) && !imgError;
+
   return (
     <div
       role="dialog"
@@ -32,8 +37,8 @@ export default function AnimeDetailModal({ anime, onClose }) {
         position: 'fixed',
         inset: 0,
         zIndex: 100,
-        backgroundColor: 'rgba(20, 27, 39, 0.8)',
-        backdropFilter: 'blur(4px)',
+        backgroundColor: 'rgba(5, 9, 18, 0.84)',
+        backdropFilter: 'blur(8px)',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
@@ -48,15 +53,16 @@ export default function AnimeDetailModal({ anime, onClose }) {
           maxHeight: '88vh',
           overflowY: 'auto',
           backgroundColor: 'var(--surface)',
-          border: '1px solid var(--border)',
+          border: '1px solid var(--cyan-border)',
           borderRadius: 'var(--radius-md)',
-          padding: '24px',
-          boxShadow: 'var(--shadow-hover)',
+          padding: '26px',
+          boxShadow: '0 26px 60px rgba(3, 7, 16, 0.8), 0 0 30px rgba(57, 139, 255, 0.18)',
+          animation: 'pageFadeIn 220ms cubic-bezier(0.2, 0, 0, 1)',
         }}
       >
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '16px' }}>
           <div>
-            <h2 style={{ fontSize: '1.35rem', fontWeight: 600 }}>{title}</h2>
+            <h2 style={{ fontSize: '1.35rem', fontWeight: 700 }}>{title}</h2>
             {secondary && (
               <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginTop: '3px' }}>{secondary}</p>
             )}
@@ -77,30 +83,24 @@ export default function AnimeDetailModal({ anime, onClose }) {
           <div
             style={{
               aspectRatio: '2 / 3',
-              backgroundColor: 'var(--surface-elevated)',
+              backgroundColor: 'var(--bg-secondary)',
               border: '1px solid var(--border-subtle)',
               borderRadius: 'var(--radius-sm)',
               overflow: 'hidden',
+              boxShadow: '0 10px 24px rgba(3, 7, 16, 0.55)',
             }}
           >
-            {anime['Image URL'] ? (
+            {showImage ? (
               <img
                 src={anime['Image URL']}
                 alt={`${title} poster`}
                 style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                onError={() => setImgError(true)}
               />
             ) : (
-              <div
-                style={{
-                  width: '100%',
-                  height: '100%',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  color: 'var(--lavender)',
-                }}
-              >
-                ✦
+              <div className="anime-poster-fallback">
+                <div className="fallback-energy-ring" aria-hidden="true" />
+                <span className="fallback-title">{title}</span>
               </div>
             )}
           </div>
@@ -122,7 +122,7 @@ export default function AnimeDetailModal({ anime, onClose }) {
               {score && (
                 <div>
                   <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>{score.label} Rating</div>
-                  <div style={{ fontSize: '0.92rem', fontWeight: 600, color: 'var(--lavender)' }}>★ {score.value}</div>
+                  <div style={{ fontSize: '0.92rem', fontWeight: 600, color: 'var(--cyan)' }}>★ {score.value}</div>
                 </div>
               )}
             </div>

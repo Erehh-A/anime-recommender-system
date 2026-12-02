@@ -41,11 +41,12 @@ export default function GenreSelector({
               backgroundColor: isSelected ? 'var(--lavender-dim)' : 'var(--surface)',
               color: isSelected ? 'var(--text-primary)' : 'var(--text-secondary)',
               cursor: 'pointer',
+              boxShadow: isSelected ? '0 0 12px rgba(57, 139, 255, 0.28)' : 'none',
               transform: isSelected ? 'translateY(-1px)' : 'none',
               transition: 'all var(--transition-fast)',
             }}
           >
-            {isSelected ? `✦ ${genre}` : genre}
+            {genre}
           </button>
         );
       })}

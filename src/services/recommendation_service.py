@@ -41,6 +41,7 @@ import numpy as np
 import pandas as pd
 import scipy.sparse as sp
 
+from src.data.image_enrichment import load_image_cache
 from src.models.similarity_engine import SimilarityEngine, get_engine
 from src.models.ranking_engine import (
     HybridRankingEngine,
@@ -145,9 +146,26 @@ class RecommendationService:
         """
         self.sim_engine = similarity_engine or get_engine()
         self.ranking_engine = ranking_engine or get_ranking_engine()
-        self.catalog = self.sim_engine.catalog
+        self.catalog = self.sim_engine.catalog.copy()
         self.matrix = self.sim_engine.matrix
         self.row_mapping = self.sim_engine.row_mapping
+
+        # Fill missing Image URLs from local AniList image cache (without modifying catalog CSV)
+        image_cache = load_image_cache()
+        if image_cache and "Image URL" in self.catalog.columns and "anilist_id" in self.catalog.columns:
+            missing_img = self.catalog["Image URL"].isna() | (
+                self.catalog["Image URL"].astype(str).str.strip() == ""
+            )
+            if missing_img.any():
+                def _lookup_cached_url(al_id: Any) -> Optional[str]:
+                    if pd.isna(al_id):
+                        return None
+                    return image_cache.get(str(int(float(al_id))))
+
+                cached_urls = self.catalog.loc[missing_img, "anilist_id"].map(_lookup_cached_url)
+                valid_cached = cached_urls.notna()
+                if valid_cached.any():
+                    self.catalog.loc[cached_urls[valid_cached].index, "Image URL"] = cached_urls[valid_cached]
 
         # Precompute canonical genre taxonomy
         all_genres = set()

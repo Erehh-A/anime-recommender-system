@@ -51,8 +51,23 @@ export default function AnimeCard({
             onError={() => setImgError(true)}
           />
         ) : (
-          <div className="anime-poster-fallback" aria-label="Artwork unavailable">
-            <span className="fallback-star" aria-hidden="true">✦</span>
+          <div className="anime-poster-fallback" aria-label={title}>
+            <div className="fallback-energy-ring" aria-hidden="true" />
+            <svg
+              className="fallback-emblem"
+              viewBox="0 0 64 36"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M17.5 29C10.6 29 5 24.4 5 18.7C5 13.7 9.4 9.5 15.1 8.6C17.2 4.7 21.8 2 27.2 2C33.1 2 38.2 5.2 40.3 9.8C41.8 9.2 43.5 8.9 45.3 8.9C52.9 8.9 59 13.9 59 20.1C59 25.5 54.1 29 47.4 29H17.5Z"
+                fill="rgba(57, 139, 255, 0.25)"
+                stroke="#55C5FF"
+                strokeWidth="2.1"
+                strokeLinejoin="round"
+              />
+            </svg>
             <span className="fallback-title">{title}</span>
           </div>
         )}

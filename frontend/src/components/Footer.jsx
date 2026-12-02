@@ -9,7 +9,7 @@ export default function Footer({ onNavigate }) {
         borderTop: '1px solid var(--border-subtle)',
         padding: '28px 0',
         marginTop: 'auto',
-        backgroundColor: 'rgba(32, 42, 58, 0.9)',
+        backgroundColor: 'rgba(10, 13, 18, 0.94)',
       }}
     >
       <div
@@ -23,7 +23,7 @@ export default function Footer({ onNavigate }) {
         }}
       >
         <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
-          <span style={{ fontWeight: 600, fontSize: '0.96rem', color: 'var(--text-primary)' }}>
+          <span style={{ fontWeight: 700, fontSize: '0.98rem', color: 'var(--text-primary)' }}>
             AniTwist
           </span>
           <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>

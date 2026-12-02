@@ -5,8 +5,7 @@
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
   overflow: hidden;
-  box-shadow: var(--shadow-soft);
-  transition: transform var(--transition-base), border-color var(--transition-fast), box-shadow var(--transition-base);
+  transition: border-color var(--transition-base), background-color var(--transition-base);
 }
 
 .anime-card.clickable {
@@ -14,16 +13,15 @@
 }
 
 .anime-card.clickable:hover {
-  transform: translateY(-4px);
-  border-color: var(--lavender-border);
-  box-shadow: var(--shadow-hover);
+  border-color: rgba(79, 209, 255, 0.45);
+  background-color: var(--surface-elevated);
 }
 
 .anime-poster-wrap {
   position: relative;
   width: 100%;
   aspect-ratio: 2 / 3;
-  background-color: var(--surface-elevated);
+  background-color: var(--bg-secondary);
   overflow: hidden;
   border-bottom: 1px solid var(--border-subtle);
 }
@@ -32,37 +30,54 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 340ms ease;
+  transition: transform 380ms cubic-bezier(0.2, 0, 0, 1);
 }
 
 .anime-card.clickable:hover .anime-poster {
-  transform: scale(1.03);
+  transform: scale(1.04);
 }
 
 .anime-poster-fallback {
+  position: relative;
   width: 100%;
   height: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 18px;
+  padding: 20px;
   text-align: center;
-  gap: 10px;
-  background: linear-gradient(160deg, var(--surface-elevated) 0%, var(--bg) 100%);
+  gap: 14px;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(155, 123, 255, 0.16) 0%, rgba(17, 24, 41, 0.94) 56%, #060913 100%);
+  overflow: hidden;
 }
 
-.fallback-star {
-  color: var(--lavender);
-  font-size: 1.15rem;
-  opacity: 0.75;
+.fallback-energy-ring {
+  position: absolute;
+  width: 126px;
+  height: 126px;
+  border-radius: 50%;
+  border: 1px solid rgba(79, 209, 255, 0.22);
+  pointer-events: none;
+}
+
+.fallback-emblem {
+  position: relative;
+  width: 42px;
+  height: 24px;
 }
 
 .fallback-title {
-  font-size: 0.86rem;
-  color: var(--text-secondary);
-  font-weight: 500;
+  position: relative;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  font-weight: 600;
   line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .rank-badge {
@@ -70,11 +85,11 @@
   top: 9px;
   left: 9px;
   padding: 3px 9px;
-  font-size: 0.75rem;
-  font-weight: 600;
-  background-color: rgba(32, 42, 58, 0.88);
-  color: var(--lavender);
-  border: 1px solid var(--lavender-border);
+  font-size: 0.74rem;
+  font-weight: 700;
+  background-color: rgba(6, 9, 19, 0.86);
+  color: var(--cyan);
+  border: 1px solid var(--cyan-border);
   border-radius: var(--radius-sm);
 }
 
@@ -84,10 +99,10 @@
   right: 9px;
   padding: 3px 8px;
   font-size: 0.74rem;
-  font-weight: 500;
-  background-color: rgba(32, 42, 58, 0.88);
-  color: var(--text-primary);
-  border: 1px solid var(--border);
+  font-weight: 600;
+  background-color: rgba(6, 9, 19, 0.86);
+  color: var(--amber);
+  border: 1px solid var(--amber-border);
   border-radius: var(--radius-sm);
 }
 
@@ -132,7 +147,7 @@
 .anime-genres {
   display: flex;
   flex-wrap: wrap;
-  gap: 5px;
+  gap: 6px;
   margin-top: auto;
   padding-top: 4px;
 }
@@ -140,16 +155,13 @@
 .genre-tag {
   font-size: 0.72rem;
   padding: 2px 8px;
-  border-radius: var(--radius-sm);
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  background-color: rgba(23, 33, 54, 0.9);
+  border: 1px solid var(--border);
   color: var(--text-secondary);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .anime-card.clickable:hover {
-    transform: none;
-  }
   .anime-card.clickable:hover .anime-poster {
     transform: none;
   }

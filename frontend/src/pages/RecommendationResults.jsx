@@ -3,6 +3,13 @@ import AnimeCard from '../components/AnimeCard';
 import AnimeDetailModal from '../components/AnimeDetailModal';
 import EmptyState from '../components/EmptyState';
 import { getDisplayTitle } from '../api/anime';
+import './RecommendationResults.css';
+
+const SORT_OPTIONS = [
+  { id: 'recommended', label: 'Recommended' },
+  { id: 'highest', label: 'Highest Rated (MAL)' },
+  { id: 'lowest', label: 'Lowest Rated (MAL)' },
+];
 
 export default function RecommendationResults({ resultState, onNavigate }) {
   const [sortOrder, setSortOrder] = useState('recommended'); // 'recommended' | 'highest' | 'lowest'
@@ -62,23 +69,15 @@ export default function RecommendationResults({ resultState, onNavigate }) {
     );
   }
 
-  const { mode, response, favoriteItems } = resultState;
+  const { mode, request, response, favoriteItems } = resultState;
   const backTarget = mode === 'beginner' ? 'beginner' : 'experienced';
+  const requestedTopK = request && typeof request.top_k === 'number' ? request.top_k : null;
+  const hasShortfall = requestedTopK !== null && sortedResults.length > 0 && sortedResults.length < requestedTopK;
 
   return (
     <section className="page-section">
       <div className="container">
-        {/* Header */}
-        <div
-          className="page-header"
-          style={{
-            display: 'flex',
-            flexWrap: 'wrap',
-            justifyContent: 'space-between',
-            alignItems: 'flex-end',
-            gap: '20px',
-          }}
-        >
+        <div className="results-hero-bar">
           <div>
             <div className="jp-caption">
               <span className="jp-text">次のお気に入りを見つけよう</span>
@@ -92,6 +91,12 @@ export default function RecommendationResults({ resultState, onNavigate }) {
                   ? `Tailored from ${response.user_profile.favorite_count} favourite ${response.user_profile.favorite_count === 1 ? 'anime' : 'anime'} in your taste profile.`
                   : 'Personalized anime picks tailored to your preferences.'}
             </p>
+            <div className="results-count-pill">
+              <span className="results-count-num">{sortedResults.length}</span>
+              <span className="results-count-label">
+                {sortedResults.length === 1 ? 'anime pick' : 'anime picks'} in your collection
+              </span>
+            </div>
           </div>
 
           <button
@@ -103,77 +108,43 @@ export default function RecommendationResults({ resultState, onNavigate }) {
           </button>
         </div>
 
-        {/* Seed Summary Strip */}
+        {hasShortfall && (
+          <div className="results-shortfall-note" role="status">
+            Showing {sortedResults.length} of {requestedTopK} requested recommendations — only {sortedResults.length} matching titles met all selected filters.
+          </div>
+        )}
+
         {mode === 'experienced' && favoriteItems && favoriteItems.length > 0 && (
-          <div
-            style={{
-              display: 'flex',
-              flexWrap: 'wrap',
-              alignItems: 'center',
-              gap: '8px',
-              marginBottom: '22px',
-              padding: '12px 16px',
-              backgroundColor: 'var(--surface)',
-              border: '1px solid var(--border-subtle)',
-              borderRadius: 'var(--radius-md)',
-            }}
-          >
-            <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)', marginRight: '4px' }}>
-              Based on:
-            </span>
+          <div className="results-seeds-strip">
+            <span className="seeds-label">Based on your favourites:</span>
             {favoriteItems.map((item) => (
-              <span
-                key={item.anime_id}
-                style={{
-                  fontSize: '0.82rem',
-                  fontWeight: 500,
-                  padding: '3px 10px',
-                  borderRadius: 'var(--radius-sm)',
-                  backgroundColor: 'var(--lavender-dim)',
-                  border: '1px solid var(--lavender-border)',
-                  color: 'var(--text-primary)',
-                }}
-              >
-                ✦ {getDisplayTitle(item)}
+              <span key={item.anime_id} className="seed-chip">
+                {getDisplayTitle(item)}
               </span>
             ))}
           </div>
         )}
 
-        {/* Controls Bar: Count + Rating Sort Filter */}
-        <div
-          style={{
-            display: 'flex',
-            flexWrap: 'wrap',
-            justifyContent: 'space-between',
-            alignItems: 'center',
-            gap: '14px',
-            marginBottom: '24px',
-          }}
-        >
-          <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
-            ✦ {sortedResults.length} {sortedResults.length === 1 ? 'pick' : 'picks'} ready for you
+        <div className="results-controls-bar">
+          <span style={{ fontSize: '0.86rem', color: 'var(--text-muted)' }}>
+            Click any poster to inspect full details &amp; synopsis
           </span>
 
-          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
-            <label htmlFor="rating-sort" style={{ fontSize: '0.84rem', color: 'var(--text-muted)' }}>
-              Sort by:
-            </label>
-            <select
-              id="rating-sort"
-              className="select"
-              value={sortOrder}
-              onChange={(e) => setSortOrder(e.target.value)}
-              style={{ width: 'auto', minWidth: '210px', height: '36px', fontSize: '0.86rem' }}
-            >
-              <option value="recommended">Recommended (default)</option>
-              <option value="highest">Highest Rated (MAL Rating)</option>
-              <option value="lowest">Lowest Rated (MAL Rating)</option>
-            </select>
+          <div className="sort-segmented" role="group" aria-label="Sort recommendations">
+            {SORT_OPTIONS.map((opt) => (
+              <button
+                key={opt.id}
+                type="button"
+                className={`sort-pill-btn ${sortOrder === opt.id ? 'active' : ''}`}
+                aria-pressed={sortOrder === opt.id}
+                onClick={() => setSortOrder(opt.id)}
+              >
+                {opt.label}
+              </button>
+            ))}
           </div>
         </div>
 
-        {/* Results Grid */}
         {sortedResults.length === 0 ? (
           <EmptyState
             title="No matches found for these filters"

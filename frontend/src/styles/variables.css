@@ -1,47 +1,74 @@
 :root {
-  /* Stormy Night Palette — Dark Slate, Not Black */
-  --bg: #202A3A;
-  --surface: #29364B;
-  --surface-elevated: #344158;
-  --surface-hover: #3B4963;
-  --border: #46536A;
-  --border-subtle: #354359;
+  /* Dominant Midnight Blue & Charcoal Backgrounds */
+  --bg: #060913;
+  --bg-secondary: #0B101E;
+  --surface: #111829;
+  --surface-elevated: #172136;
+  --surface-hover: #1D2942;
+  --border: #25334F;
+  --border-subtle: #1A243A;
 
-  /* Typography Colors */
-  --text-primary: #F0F1F5;
-  --text-secondary: #BEC6D4;
-  --text-muted: #929DB1;
+  /* Typography */
+  --text-primary: #F2F5FC;
+  --text-secondary: #B2C0D8;
+  --text-muted: #7685A0;
 
-  /* Silver, Lavender & Storm Blue Accents */
-  --accent: #A9B4CA;
-  --accent-hover: #D9DCE8;
-  --accent-dim: rgba(169, 180, 202, 0.15);
-  --accent-border: rgba(181, 163, 213, 0.45);
+  /* Controlled Multicolour Accent System */
+  --blue: #3A8BFF;
+  --blue-dim: rgba(58, 139, 255, 0.14);
+  --blue-border: rgba(58, 139, 255, 0.42);
 
-  --lavender: #B5A3D5;
-  --lavender-dim: rgba(181, 163, 213, 0.16);
-  --lavender-border: rgba(181, 163, 213, 0.48);
-  --storm-blue: #7188A8;
+  --cyan: #4FD1FF;
+  --cyan-dim: rgba(79, 209, 255, 0.12);
+  --cyan-border: rgba(79, 209, 255, 0.4);
 
-  --secondary-accent: #D99B9E;
-  --secondary-dim: rgba(217, 155, 158, 0.14);
-  --secondary-border: rgba(217, 155, 158, 0.42);
+  --violet: #9B7BFF;
+  --violet-dim: rgba(155, 123, 255, 0.14);
+  --violet-border: rgba(155, 123, 255, 0.42);
+
+  --crimson: #E03E52;
+  --burgundy: #8E1B31;
+  --crimson-dim: rgba(224, 62, 82, 0.14);
+  --crimson-border: rgba(224, 62, 82, 0.45);
+
+  --teal: #2DD4BF;
+  --teal-dim: rgba(45, 212, 191, 0.13);
+  --teal-border: rgba(45, 212, 191, 0.38);
+
+  --amber: #F5A623;
+  --amber-dim: rgba(245, 166, 35, 0.13);
+  --amber-border: rgba(245, 166, 35, 0.4);
+
+  /* Semantic Aliases (preserved for existing components) */
+  --accent: var(--blue);
+  --accent-hover: var(--cyan);
+  --accent-dim: var(--blue-dim);
+  --accent-border: var(--blue-border);
+
+  --lavender: var(--violet);
+  --lavender-dim: var(--violet-dim);
+  --lavender-border: var(--violet-border);
+
+  --secondary-accent: var(--crimson);
+  --secondary-dim: var(--crimson-dim);
+  --secondary-border: var(--crimson-border);
+  --storm-blue: #32466B;
 
   /* Fonts */
   --font-sans: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-jp: 'Noto Sans JP', 'Inter', sans-serif;
 
-  /* Radii & Shadows */
+  /* Radii & Restrained Elevation */
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 14px;
-  --shadow-soft: 0 8px 24px rgba(15, 22, 34, 0.25);
-  --shadow-hover: 0 12px 30px rgba(15, 22, 34, 0.35);
+  --shadow-soft: 0 8px 24px rgba(3, 6, 14, 0.42);
+  --shadow-hover: 0 12px 28px rgba(3, 6, 14, 0.56);
 
-  --container-max: 1180px;
-  --nav-height: 64px;
+  --container-max: 1200px;
+  --nav-height: 66px;
 
   /* Transitions */
   --transition-fast: 160ms cubic-bezier(0.2, 0, 0, 1);
-  --transition-base: 260ms cubic-bezier(0.2, 0, 0, 1);
+  --transition-base: 280ms cubic-bezier(0.2, 0, 0, 1);
 }

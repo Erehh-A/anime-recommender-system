@@ -3,9 +3,11 @@ import {
   fetchGenres,
   fetchFormats,
   generateExperiencedRecommendations,
+  getDisplayTitle,
 } from '../api/anime';
 import AnimeSearch from '../components/AnimeSearch';
 import GenreSelector from '../components/GenreSelector';
+import './ExperiencedMode.css';
 
 export default function ExperiencedMode({ onResults }) {
   const [genres, setGenres] = useState([]);
@@ -100,13 +102,11 @@ export default function ExperiencedMode({ onResults }) {
         </div>
 
         <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '26px' }}>
-          {/* Favorite Anime Selection */}
-          <div className="panel" style={{ borderColor: favorites.length > 0 ? 'var(--lavender-border)' : 'var(--border-subtle)' }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-              <span style={{ fontSize: '0.84rem', fontWeight: 600, color: 'var(--lavender)' }}>
-                ✦ Your Favourites
-              </span>
-              <span style={{ fontSize: '0.82rem', color: 'var(--text-secondary)' }}>
+          {/* Visual Favorite Collection Builder */}
+          <div className="exp-fav-builder">
+            <div className="exp-fav-header">
+              <span className="exp-fav-kicker">YOUR FAVOURITE COLLECTION</span>
+              <span className="exp-fav-count">
                 {favorites.length} {favorites.length === 1 ? 'anime' : 'anime'} selected
               </span>
             </div>
@@ -115,22 +115,49 @@ export default function ExperiencedMode({ onResults }) {
               label="Add anime you love"
               placeholder="Search by title (e.g. Cowboy Bebop, Steins;Gate, Jujutsu Kaisen)..."
               helperText="Add as many favourites as you like — we blend them together into one taste profile."
-              selectedItems={favorites}
+              selectedItems={[]}
               excludedIds={allAssignedIds}
               onSelect={(anime) => setFavorites((prev) => [...prev, anime])}
               onRemove={(id) => setFavorites((prev) => prev.filter((a) => a.anime_id !== id))}
               chipTone="accent"
             />
+
+            {favorites.length > 0 && (
+              <div className="exp-poster-collection" aria-label="Selected favourite anime">
+                {favorites.map((anime) => {
+                  const title = getDisplayTitle(anime);
+                  return (
+                    <div key={anime.anime_id} className="exp-fav-tile">
+                      {anime['Image URL'] ? (
+                        <img
+                          src={anime['Image URL']}
+                          alt={`${title} poster`}
+                          className="exp-fav-tile-poster"
+                        />
+                      ) : (
+                        <div className="exp-fav-tile-fallback">{title}</div>
+                      )}
+                      <button
+                        type="button"
+                        className="exp-fav-remove"
+                        onClick={() => setFavorites((prev) => prev.filter((a) => a.anime_id !== anime.anime_id))}
+                        aria-label={`Remove ${title} from favourites`}
+                        title={`Remove ${title}`}
+                      >
+                        ×
+                      </button>
+                      <div className="exp-fav-tile-info">
+                        <span className="exp-fav-tile-title" title={title}>{title}</span>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
           </div>
 
           {/* Exclusions */}
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
-              gap: '20px',
-            }}
-          >
+          <div className="exp-exclusions-grid">
             <div className="panel">
               <AnimeSearch
                 label="Already Watched (Optional)"
@@ -182,13 +209,7 @@ export default function ExperiencedMode({ onResults }) {
               <GenreSelector genres={genres} selected={selectedGenres} onChange={setSelectedGenres} />
             </div>
 
-            <div
-              style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))',
-                gap: '16px',
-              }}
-            >
+            <div className="exp-filters-grid">
               <div className="field-group">
                 <label className="field-label" htmlFor="exp-format">Format</label>
                 <select
@@ -263,7 +284,7 @@ export default function ExperiencedMode({ onResults }) {
                 type="checkbox"
                 checked={diversify}
                 onChange={(e) => setDiversify(e.target.checked)}
-                style={{ accentColor: 'var(--lavender)', width: '16px', height: '16px' }}
+                style={{ accentColor: 'var(--crimson)', width: '16px', height: '16px' }}
               />
               <span>
                 Keep results varied across different series (limit sequels from the same franchise)
@@ -277,8 +298,8 @@ export default function ExperiencedMode({ onResults }) {
               style={{
                 padding: '12px 16px',
                 borderRadius: 'var(--radius-md)',
-                border: '1px solid var(--secondary-border)',
-                backgroundColor: 'var(--secondary-dim)',
+                border: '1px solid var(--crimson-border)',
+                backgroundColor: 'var(--crimson-dim)',
                 color: 'var(--text-primary)',
                 fontSize: '0.9rem',
               }}

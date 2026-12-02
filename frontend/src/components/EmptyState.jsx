@@ -7,7 +7,7 @@ export default function EmptyState({
 }) {
   return (
     <div className="state-box">
-      <span style={{ color: 'var(--lavender)', fontSize: '1.1rem' }} aria-hidden="true">✦</span>
+      <span style={{ color: 'var(--cyan)', fontSize: '1.1rem' }} aria-hidden="true">◆</span>
       <h3 className="state-title">{title}</h3>
       <p className="state-desc">{message}</p>
       {action && <div style={{ marginTop: 8 }}>{action}</div>}

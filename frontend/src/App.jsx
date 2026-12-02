@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import AtmosphereEffects from './components/AtmosphereEffects';
+import CyberAtmosphere from './components/CyberAtmosphere';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import MadaraEye from './components/MadaraEye';
 import Home from './pages/Home';
 import BeginnerMode from './pages/BeginnerMode';
 import ExperiencedMode from './pages/ExperiencedMode';
@@ -43,7 +44,7 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <AtmosphereEffects />
+      <CyberAtmosphere activePage={activePage} />
       <Navbar activePage={activePage} onNavigate={navigate} />
 
       <main className="main-content" key={activePage}>
@@ -58,6 +59,7 @@ export default function App() {
       </main>
 
       <Footer onNavigate={navigate} />
+      <MadaraEye />
     </div>
   );
 }

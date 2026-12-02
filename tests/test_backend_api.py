@@ -139,6 +139,23 @@ class TestBackendAPI(unittest.TestCase):
         self.assertGreater(data["total"], 0)
         self.assertLessEqual(len(data["results"]), 10)
 
+    def test_12_recommendation_counts_beginner_and_experienced(self):
+        """Ensure top_k of 8, 12, and 30 return exact requested counts in both modes."""
+        for k in (8, 12, 30):
+            beg_resp = self.client.post(
+                "/api/recommendations/beginner",
+                json={"starter_pack_id": "action_adventure", "top_k": k},
+            )
+            self.assertEqual(beg_resp.status_code, 200)
+            self.assertEqual(len(beg_resp.json()["results"]), k)
+
+            exp_resp = self.client.post(
+                "/api/recommendations/experienced",
+                json={"favorite_anime_ids": [1535, 1], "top_k": k, "diversify": True},
+            )
+            self.assertEqual(exp_resp.status_code, 200)
+            self.assertEqual(len(exp_resp.json()["results"]), k)
+
 
 if __name__ == "__main__":
     unittest.main()

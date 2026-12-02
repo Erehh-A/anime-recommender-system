@@ -8,6 +8,9 @@ import {
 import GenreSelector from '../components/GenreSelector';
 import LoadingState from '../components/LoadingState';
 import ErrorState from '../components/ErrorState';
+import './BeginnerMode.css';
+
+const PACK_TONES = ['blue', 'crimson', 'violet', 'teal', 'amber', 'cyan'];
 
 export default function BeginnerMode({ onResults }) {
   const [starterPacks, setStarterPacks] = useState([]);
@@ -125,88 +128,54 @@ export default function BeginnerMode({ onResults }) {
         </div>
 
         <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '30px' }}>
-          {/* Step 1: Starter Packs */}
+          {/* Step 1: Curated Starter Collections */}
           <div>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '14px' }}>
-              <label className="field-label">1. Choose a starter pack</label>
+              <label className="field-label">1. Choose a curated starter pack</label>
               <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
-                {starterPacks.length} packs
+                {starterPacks.length} collections
               </span>
             </div>
 
-            <div
-              style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))',
-                gap: '14px',
-              }}
-            >
-              {starterPacks.map((pack) => {
+            <div className="packs-grid">
+              {starterPacks.map((pack, idx) => {
                 const isSelected = pack.id === selectedPackId;
+                const tone = PACK_TONES[idx % PACK_TONES.length];
                 return (
                   <button
                     key={pack.id}
                     type="button"
+                    data-tone={tone}
                     onClick={() => setSelectedPackId(pack.id)}
                     aria-pressed={isSelected}
-                    style={{
-                      textAlign: 'left',
-                      padding: '18px',
-                      borderRadius: 'var(--radius-md)',
-                      border: `1px solid ${isSelected ? 'var(--lavender-border)' : 'var(--border-subtle)'}`,
-                      backgroundColor: isSelected ? 'var(--surface-elevated)' : 'var(--surface)',
-                      boxShadow: isSelected ? 'var(--shadow-hover)' : 'var(--shadow-soft)',
-                      transform: isSelected ? 'translateY(-2px)' : 'none',
-                      cursor: 'pointer',
-                      display: 'flex',
-                      flexDirection: 'column',
-                      justifyContent: 'space-between',
-                      gap: '14px',
-                      transition: 'all var(--transition-fast)',
-                    }}
+                    className={`pack-card ${isSelected ? 'selected' : ''}`}
                   >
                     <div>
-                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '8px' }}>
-                        <span style={{ fontWeight: 600, fontSize: '1.02rem', color: 'var(--text-primary)' }}>
-                          {pack.name}
-                        </span>
-                        {isSelected && (
-                          <span style={{ fontSize: '0.78rem', fontWeight: 600, color: 'var(--lavender)' }}>
-                            ✦ Selected
-                          </span>
-                        )}
+                      <div className="pack-card-top">
+                        <span className="pack-name">{pack.name}</span>
+                        {isSelected && <span className="pack-selected-pill">Selected</span>}
                       </div>
-                      <p style={{ fontSize: '0.86rem', color: 'var(--text-secondary)', marginTop: '6px', lineHeight: 1.55 }}>
-                        {pack.description}
-                      </p>
+                      <p className="pack-desc">{pack.description}</p>
                     </div>
 
-                    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '10px' }}>
-                      <div style={{ display: 'flex', gap: '6px' }}>
+                    <div className="pack-footer">
+                      <div className="pack-posters">
                         {(pack.seed_anime || []).map((seed) => (
                           <div
                             key={seed.anime_id}
                             title={seed['English name'] || seed.Name}
-                            style={{
-                              width: '32px',
-                              height: '44px',
-                              borderRadius: '4px',
-                              overflow: 'hidden',
-                              border: '1px solid var(--border)',
-                              backgroundColor: 'var(--bg)',
-                            }}
+                            className="pack-poster-thumb"
                           >
                             {seed['Image URL'] && (
                               <img
                                 src={seed['Image URL']}
                                 alt={seed['English name'] || seed.Name}
-                                style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                               />
                             )}
                           </div>
                         ))}
                       </div>
-                      <span style={{ fontSize: '0.76rem', color: 'var(--text-muted)' }}>
+                      <span className="pack-tags">
                         {(pack.tags || []).slice(0, 2).join(' · ')}
                       </span>
                     </div>
@@ -242,13 +211,7 @@ export default function BeginnerMode({ onResults }) {
               <GenreSelector genres={genres} selected={selectedGenres} onChange={setSelectedGenres} />
             </div>
 
-            <div
-              style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))',
-                gap: '16px',
-              }}
-            >
+            <div className="beg-filters-grid">
               <div className="field-group">
                 <label className="field-label" htmlFor="beg-format">Preferred Format</label>
                 <select
@@ -300,7 +263,7 @@ export default function BeginnerMode({ onResults }) {
                   value={topK}
                   onChange={(e) => setTopK(Number(e.target.value))}
                 >
-                  <option value={6}>6 anime</option>
+                  <option value={8}>8 anime</option>
                   <option value={12}>12 anime</option>
                   <option value={20}>20 anime</option>
                   <option value={30}>30 anime</option>
@@ -315,8 +278,8 @@ export default function BeginnerMode({ onResults }) {
               style={{
                 padding: '12px 16px',
                 borderRadius: 'var(--radius-md)',
-                border: '1px solid var(--secondary-border)',
-                backgroundColor: 'var(--secondary-dim)',
+                border: '1px solid var(--crimson-border)',
+                backgroundColor: 'var(--crimson-dim)',
                 color: 'var(--text-primary)',
                 fontSize: '0.9rem',
               }}

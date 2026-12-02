@@ -1,0 +1,200 @@
+.cyber-atmosphere {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.atmo-illumination {
+  position: absolute;
+  inset: -10%;
+  background:
+    radial-gradient(ellipse 52% 44% at 15% 20%, rgba(58, 139, 255, 0.11) 0%, transparent 70%),
+    radial-gradient(ellipse 46% 40% at 85% 24%, rgba(155, 123, 255, 0.1) 0%, transparent 72%),
+    radial-gradient(ellipse 44% 38% at 72% 82%, rgba(224, 62, 82, 0.08) 0%, transparent 72%),
+    radial-gradient(ellipse 42% 36% at 22% 80%, rgba(45, 212, 191, 0.07) 0%, transparent 70%);
+  transition: opacity 500ms ease, transform 800ms ease;
+  animation: atmoBreath 20s ease-in-out infinite alternate;
+}
+
+/* Section-distinct colour compositions */
+.cyber-atmosphere[data-page='discover'] .atmo-illumination {
+  background:
+    radial-gradient(ellipse 52% 44% at 20% 18%, rgba(45, 212, 191, 0.11) 0%, transparent 72%),
+    radial-gradient(ellipse 48% 42% at 82% 30%, rgba(58, 139, 255, 0.12) 0%, transparent 72%),
+    radial-gradient(ellipse 44% 36% at 50% 85%, rgba(245, 166, 35, 0.06) 0%, transparent 72%);
+}
+
+.cyber-atmosphere[data-page='beginner'] .atmo-illumination {
+  background:
+    radial-gradient(ellipse 52% 44% at 16% 24%, rgba(79, 209, 255, 0.11) 0%, transparent 72%),
+    radial-gradient(ellipse 48% 42% at 84% 72%, rgba(45, 212, 191, 0.1) 0%, transparent 72%),
+    radial-gradient(ellipse 42% 36% at 75% 18%, rgba(155, 123, 255, 0.09) 0%, transparent 72%);
+}
+
+.cyber-atmosphere[data-page='experienced'] .atmo-illumination {
+  background:
+    radial-gradient(ellipse 52% 44% at 82% 20%, rgba(224, 62, 82, 0.11) 0%, transparent 72%),
+    radial-gradient(ellipse 48% 42% at 18% 42%, rgba(155, 123, 255, 0.11) 0%, transparent 72%),
+    radial-gradient(ellipse 46% 38% at 62% 84%, rgba(58, 139, 255, 0.09) 0%, transparent 72%);
+}
+
+.cyber-atmosphere[data-page='results'] .atmo-illumination {
+  background:
+    radial-gradient(ellipse 54% 44% at 22% 16%, rgba(155, 123, 255, 0.12) 0%, transparent 72%),
+    radial-gradient(ellipse 46% 40% at 80% 28%, rgba(245, 166, 35, 0.07) 0%, transparent 72%),
+    radial-gradient(ellipse 48% 38% at 48% 82%, rgba(79, 209, 255, 0.09) 0%, transparent 72%);
+}
+
+.cyber-atmosphere[data-page='about'] .atmo-illumination {
+  background:
+    radial-gradient(ellipse 54% 46% at 78% 18%, rgba(245, 166, 35, 0.08) 0%, transparent 72%),
+    radial-gradient(ellipse 48% 42% at 20% 54%, rgba(58, 139, 255, 0.11) 0%, transparent 72%),
+    radial-gradient(ellipse 44% 38% at 68% 82%, rgba(224, 62, 82, 0.08) 0%, transparent 72%);
+}
+
+.atmo-ribbons {
+  position: absolute;
+  inset: 0;
+  width: 112%;
+  height: 100%;
+  left: -6%;
+  opacity: 0.72;
+}
+
+.ribbon-a {
+  animation: ribbonDriftA 22s ease-in-out infinite alternate;
+}
+
+.ribbon-b {
+  animation: ribbonDriftB 26s ease-in-out infinite alternate;
+}
+
+.ribbon-c {
+  animation: ribbonDriftA 30s ease-in-out infinite alternate-reverse;
+}
+
+.atmo-streak {
+  position: absolute;
+  height: 1px;
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+.streak-one {
+  top: 24%;
+  left: -12%;
+  width: 56%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(79, 209, 255, 0.36) 45%,
+    rgba(155, 123, 255, 0.25) 75%,
+    transparent 100%
+  );
+  transform: rotate(-4deg);
+  animation: streakSlide 19s ease-in-out infinite alternate;
+}
+
+.streak-two {
+  bottom: 22%;
+  right: -12%;
+  width: 52%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(224, 62, 82, 0.28) 40%,
+    rgba(45, 212, 191, 0.28) 76%,
+    transparent 100%
+  );
+  transform: rotate(-3deg);
+  animation: streakSlideReverse 23s ease-in-out infinite alternate;
+}
+
+.atmo-wave-band {
+  position: absolute;
+  left: -15%;
+  right: -15%;
+  top: 46%;
+  height: 200px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(58, 139, 255, 0.05) 30%,
+    rgba(155, 123, 255, 0.06) 55%,
+    rgba(224, 62, 82, 0.04) 75%,
+    transparent 100%
+  );
+  filter: blur(28px);
+  transform: rotate(-5deg);
+  animation: waveShift 24s ease-in-out infinite alternate;
+}
+
+@keyframes atmoBreath {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(-1.5%, 1.2%, 0) scale(1.04);
+    opacity: 1;
+  }
+}
+
+@keyframes ribbonDriftA {
+  0% {
+    transform: translate3d(-18px, -8px, 0);
+  }
+  100% {
+    transform: translate3d(22px, 12px, 0);
+  }
+}
+
+@keyframes ribbonDriftB {
+  0% {
+    transform: translate3d(20px, 10px, 0);
+  }
+  100% {
+    transform: translate3d(-22px, -10px, 0);
+  }
+}
+
+@keyframes streakSlide {
+  0% {
+    transform: translateX(-6%) rotate(-4deg);
+  }
+  100% {
+    transform: translateX(18%) rotate(-3deg);
+  }
+}
+
+@keyframes streakSlideReverse {
+  0% {
+    transform: translateX(6%) rotate(-3deg);
+  }
+  100% {
+    transform: translateX(-16%) rotate(-2deg);
+  }
+}
+
+@keyframes waveShift {
+  0% {
+    transform: translateY(-14px) rotate(-5deg);
+  }
+  100% {
+    transform: translateY(16px) rotate(-3.5deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atmo-illumination,
+  .ribbon-a,
+  .ribbon-b,
+  .ribbon-c,
+  .streak-one,
+  .streak-two,
+  .atmo-wave-band {
+    animation: none !important;
+  }
+}

@@ -146,7 +146,7 @@ Open the local URL displayed by Vite.
 
 ## 👩‍💻 Author
 
-**Sneha Awasthi**
+**AYUSHH**
 
 Computer Science Engineering Student | Machine Learning & Full-Stack Development Enthusiast
 
